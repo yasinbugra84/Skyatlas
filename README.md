@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.01-Alpha](download/skyatlas-v0.01-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.01-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.01-Alpha/skyatlas-v0.01-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
