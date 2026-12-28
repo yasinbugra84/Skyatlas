@@ -27,8 +27,11 @@ The item list and recipes come from the NotEnoughUpdates repository, and the
 shard fusion recipes from SkyShards, both under the MIT License:
 assets/skyatlas/licenses/neu-repo.txt and skyshards.txt in the mod's file.
 
+Player profiles in the profile viewer: data from SkyCrypt, https://sky.shiiyu.moe.
+
 Price history and sales are provided by SkyCofl, https://sky.coflnet.com/data.
 
 SkyAtlas is provided "as is", without any warranty. The author is not
 responsible for any loss, damage or account action that comes from using
-it. SkyAtlas is not affiliated with or endorsed by Hypixel or Mojang.
+it. SkyAtlas is not affiliated with or endorsed by Hypixel, Mojang
+or SkyCrypt.

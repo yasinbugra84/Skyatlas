@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.01-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.01-Alpha/skyatlas-v0.01-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.02-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.02-Alpha/skyatlas-v0.02-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -14,7 +14,7 @@ This is an alpha: expect some rough edges. The mod is free and closed source.
 
 Features marked **(new)** are still being tested in the game. They are in the *Experimental* section of the settings.
 
-**Contents:** [Settings and themes](#settings-and-themes) · [Item tooltip](#item-tooltip) · [Items in slots](#items-in-slots) · [Prices and value](#prices-and-value) · [Bazaar](#bazaar) · [Auction House](#auction-house) · [Museum, accessories and reforges](#museum-accessories-and-reforges) · [Storage](#storage) · [Inventory](#inventory) · [Recipes](#recipes) · [Profit trackers](#profit-trackers) · [Garden](#garden) · [Greenhouse](#greenhouse) · [Shards and fusion](#shards-and-fusion) · [Mining](#mining) · [Foraging](#foraging) · [Fishing](#fishing) · [Hunting](#hunting) · [Critter Safari](#critter-safari) · [Slayer](#slayer) · [Combat](#combat) · [Dungeons](#dungeons) · [The Rift](#the-rift) · [Events](#events) · [Warp map](#warp-map) · [Waypoints and highlights](#waypoints-and-highlights) · [Scoreboard, tab list and bars](#scoreboard-tab-list-and-bars) · [Chat](#chat) · [Cosmetics and visuals](#cosmetics-and-visuals) · [Commands](#commands) · [Requirements](#requirements) · [Credits](#credits) · [Bugs and ideas](#bugs-and-ideas)
+**Contents:** [Settings and themes](#settings-and-themes) · [Item tooltip](#item-tooltip) · [Items in slots](#items-in-slots) · [Prices and value](#prices-and-value) · [Bazaar](#bazaar) · [Auction House](#auction-house) · [Museum, accessories and reforges](#museum-accessories-and-reforges) · [Storage](#storage) · [Inventory](#inventory) · [Recipes](#recipes) · [Profit trackers](#profit-trackers) · [Garden](#garden) · [Greenhouse](#greenhouse) · [Shards and fusion](#shards-and-fusion) · [Mining](#mining) · [Foraging](#foraging) · [Fishing](#fishing) · [Hunting](#hunting) · [Critter Safari](#critter-safari) · [Slayer](#slayer) · [Combat](#combat) · [Dungeons](#dungeons) · [The Rift](#the-rift) · [Events](#events) · [Warp map](#warp-map) · [Waypoints and highlights](#waypoints-and-highlights) · [Scoreboard, tab list and bars](#scoreboard-tab-list-and-bars) · [Chat](#chat) · [Profile viewer](#profile-viewer) · [Cosmetics and visuals](#cosmetics-and-visuals) · [Commands](#commands) · [Requirements](#requirements) · [Credits](#credits) · [Bugs and ideas](#bugs-and-ideas)
 
 ---
 
@@ -22,7 +22,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Settings](screenshots/02.jpg)
 
-- Over 500 switches on one screen, sorted into sections. Search in everything or only in the open section.
+- Over 500 switches on one screen, sorted into sections. The search finds a setting by its name, its description or its choices, and forgives typing mistakes.
 - "Modified" shows what you changed. One button resets a setting, a section or all of them.
 - Every highlight, waypoint and warning has its own switch and, where it is drawn, its own color.
 - **Screen editor** (`/sa gui`): drag, resize and snap every box to an edge, keep a layout for each island, and hide all but the boxes you choose with one key.
@@ -30,6 +30,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 ![Themes](screenshots/03.jpg)
 
 - **Themes** for menus, tooltips and the screen: four dragon frames, a classic one and one without a frame, or your own colors and opacity. Dragon frames can move, with flames, sparks and light.
+- **Theme screen** (`/sa theme`): it opens over the game and shows each theme as you pick it. Save, name, copy and paste your own.
 - Share a theme with `/sa theme export` and `/sa theme import`.
 
 ## Item tooltip
@@ -68,7 +69,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Bazaar](screenshots/07.jpg)
 
-- **Your orders** colored: first in line, shared or outbid, and gold when filled. A chat line tells when one falls behind or is filled, and a click on it opens your orders.
+- **Your orders** colored: first in line, shared or outbid, and gold when filled. Each of the four colors is yours to choose. A chat line tells when one falls behind or is filled, and a click on it opens your orders.
 - **Search screen** with item icons, suggestions and recent searches, in place of the sign. It also works for the Auction House and the Museum. Recent searches stay beside the Bazaar, one click away.
 - **Number box** in place of the amount and price signs, and a "max order" button.
 - The daily limit and what is left of it.
@@ -116,12 +117,12 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Inventory](screenshots/13.jpg)
 
-- Your equipment beside the player, and eighteen command buttons of your own around the inventory or every menu.
+- Your equipment beside the player, and command buttons of your own around the inventory or every menu, in rows above and below and columns at both sides.
 - **Protection:** favorite items that cannot be dropped, sold, traded or salvaged, and locked slots. The drop key still works for class abilities in dungeons.
 - **Item log:** what came in and went out, with sacks and fusions.
 - **Anvil helper:** books that can be combined are marked.
 - The mouse stays where it was between menus, and potion effects beside the inventory can be hidden.
-- A key to open the Loadouts menu, and one for each loadout in it **(new)**.
+- A key to open the Loadouts menu, and one for each loadout in it, written on the loadout.
 
 ## Recipes
 
@@ -137,7 +138,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Trackers](screenshots/15.jpg)
 
-Each tracker shows its time, coins per hour, the items with their worth, and a total. It counts the session and the whole profile, and one button switches between Instant Sell and Sell Order prices. Trackers can pause while you are AFK. Your own gear is never counted as a drop.
+Each tracker shows its time, coins per hour, the items with their worth, and a total. It counts the session and the whole profile, and one button switches between Instant Sell and Sell Order prices. Trackers can pause while you are AFK, and hide on another island until you gain something there. The Slayer box goes away when you stop fighting. Your own gear is never counted as a drop.
 
 | Area | Trackers |
 | --- | --- |
@@ -220,7 +221,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - A large bobber timer, and a line when the Flash enchant pulls a fish in at once.
 - Titles and sounds for rare sea creatures, your own and nearby ones. Choose which.
 - **Hotspots:** their edge as a clean ring, the direction of the Hotspot Radar, and a chat line with the buff and a button to share it.
-- The area and time left of the Totem of Corruption.
+- The area of the Totem of Corruption, off at first, and its time left.
 - Trophy fish by tier, with those you have never caught.
 - Sea creature messages shortened to the name.
 
@@ -242,7 +243,12 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Hideonwall, Hideonfloor and Duplico:** their places, and where you saw one last.
 - **Timers:** Litterbug, Doomspiral throws and Shyworm rests.
 - **Marked places:** campfires, beehives, Rockmite mounds with their hits, Scrappy's food, and Snoozle and Troodon walls.
-- **Sparkling critters:** an alarm, a gold highlight, and a line for the party.
+- **Alerts:** a Sparkling critter, a Macaw, an empty Birdfeeder, the cold and a new Starlyn Contest. The Sparkling and Macaw alerts have melodies of their own; text, color, size and volume are yours to set.
+- **Sparkling critters:** a gold highlight, a line for the party, and a collection of those you caught (`/sa sparkling`).
+- **Worth catching:** the price over each critter in sight, a frame on the best one, and a box with the best of the biome.
+- **Critter times:** your best, last and median time for each critter.
+- **Party:** who is in which biome and what they finished, shared through party chat. Off at first.
+- **Escaped critters (new):** a mark where one that broke out of your capsule was last seen.
 - Profit or loss of salvaging each shard, a warning for few capsules, and quiet chat.
 
 ## Slayer
@@ -264,7 +270,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Orbs and flares:** the time left, your own and other players', with a warning when it ends.
 - **Etherwarp:** the block you would land on, green or red.
 - Low arrow warning, with a sound.
-- **Bestiary:** families colored by progress, a panel for each island, and kills to the next milestone. Up to three pinned mobs stay on the screen with kills per hour and the time left, and a click takes one off. Mobs not maxed are highlighted in sight.
+- **Bestiary:** families colored by progress, a panel for each island, and kills to the next milestone. Up to three pinned mobs stay on the screen with kills per hour and the time left, and a click takes one off. Mobs not maxed are highlighted in sight. Your kills can be filled in without opening the menus **(new)**.
 
 ## Dungeons
 
@@ -322,12 +328,14 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **Scoreboard** as a clean panel with icons, progress bars, short numbers and what your purse just changed by.
 - **Added lines:** commissions, Forge, Sky Mall, Fetchur and Puzzler, God Potion, Booster Cookie, Century Cakes, mayor and minister, bits still to get, Garden level and crop milestone.
-- **Events:** the next ones with their times, and Jacob's contest with its crops, your pace and the medal you would get.
+- **Events:** the next ones with their times, each with a switch of its own, and Jacob's contest with its crops, your pace and the medal you would get.
+- **Your party (new):** each member's head, the leader's crown, and who is in your lobby. Needs the Hypixel Mod API mod.
+- Your computer's clock, if you like **(new)**.
 - Alerts when a buff is over or has an hour left.
 
 ![Tab list](screenshots/37b.jpg)
 
-- **Tab list** in columns with bars and short numbers.
+- **Tab list** in columns with bars and short numbers, and each player's head before their name **(new)**.
 
 ![Bars](screenshots/37c.jpg)
 
@@ -343,9 +351,19 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - Command shortcuts of your own, ready ones for menus and warps, and **Tab** for the names of friends and players you messaged.
 - **Reminders** of your own (`/sa remind`), for Kat with a button to call them, and for your stash.
 - Chat size, width and height.
-- Smooth scrolling, with a bar you can drag **(new)**.
+- Smooth scrolling, with a bar you can drag.
+- The writer's head before their name **(new)**. Chat Heads, if you use it, keeps drawing its own.
+- `/ca`, `/cp` and `/cg` switch to all, party or guild chat, or send one message there.
+- Coordinates in chat get a map pin: a click makes a waypoint.
 - Keys for up to ten commands of your own **(new)**.
-- A sound for private messages **(new)**.
+- A sound for private messages, with eight to choose from.
+- After a kick from SkyBlock, the 60 seconds until you can join again **(new)**.
+
+## Profile viewer
+
+- **`/pv`** or **`/pv <name>`** opens a player's SkyBlock profile in the game **(new)**: net worth and what it is made of, skills, slayers, dungeons, inventories and bags, pets, accessories and those missing, museum, collections, mining, bestiary and Crimson Isle.
+- You need no API key. The data comes from [SkyCrypt](https://sky.shiiyu.moe) through SkyAtlas's own server, and a click on "Data from SkyCrypt" opens the player's page there.
+- If you allow it, your own museum and accessories are filled in once a day the same way. Off at first.
 
 ## Cosmetics and visuals
 
@@ -372,6 +390,10 @@ Only you see these.
 | `/sa recipe` | Recipe browser |
 | `/sa waypoints`, `/sa route` | Waypoints and routes |
 | `/sa museum`, `/sa accessories` | Cheapest museum XP and Accessory Power |
+| `/pv`, `/pv <name>` | Profile viewer |
+| `/sa theme` | Themes |
+| `/sa sparkling` | Your Sparkling critters |
+| `/ca`, `/cp`, `/cg` | All, party or guild chat |
 | `/sa remind` | Reminders |
 | `/sa glow`, `/highlight <mob>` | Highlights |
 | `/sa theme export`, `/sa theme import` | Share a theme |
@@ -384,6 +406,7 @@ Only you see these.
 
 ## Credits
 
+- Player profiles in `/pv`: data from [SkyCrypt](https://sky.shiiyu.moe). Thank you to the SkyCrypt team for the access.
 - Price history and sales: [SkyCofl](https://sky.coflnet.com/data)
 - Tables of mobs, places and costs: [Hypixel SkyBlock Wiki](https://hypixelskyblock.minecraft.wiki), under its Creative Commons licence (CC BY-NC-SA)
 - Item list and recipes: the [NotEnoughUpdates repository](https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO), MIT
@@ -395,4 +418,4 @@ Only you see these.
 
 Report bugs and share ideas in the [issues](../../issues), with what you were doing and your `latest.log`.
 
-SkyAtlas is not affiliated with or endorsed by Hypixel or Mojang.
+SkyAtlas is not affiliated with or endorsed by Hypixel, Mojang or SkyCrypt.
