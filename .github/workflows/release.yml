@@ -1,0 +1,32 @@
+name: Release
+on:
+  push:
+    tags: ["v0.01-Alpha"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Publish the jar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GH_REPO.git" repo
+          cd repo
+          echo "4707ed1357be1a7d58c6fa047518771a70951a772548ad4b05ce4c674a25cec6  download/skyatlas-v0.01-Alpha+mc26.3.jar" | sha256sum -c -
+          cat > ../notes.md <<'NOTES'
+          **First public alpha.**
+
+          SkyAtlas is an all-in-one helper for Hypixel SkyBlock on Minecraft 26.3. This is the first version for everyone, so expect some rough edges.
+
+          - Start with `/sa` for the settings and `/sa gui` to move what is on the screen.
+          - Trackers start at the top left, the pet at the top right and the skill at the bottom right.
+          - Features still being tested are in the *Experimental* section of the settings.
+          - Needs Fabric Loader 0.20.1 or newer, Fabric API and Java 25.
+
+          Found a bug? Report it at https://github.com/yasinbugra84/SkyAtlas/issues with what you were doing and your `latest.log`.
+          NOTES
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "SkyAtlas $GITHUB_REF_NAME" --notes-file ../notes.md "download/skyatlas-v0.01-Alpha+mc26.3.jar"
