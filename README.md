@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.02-Alpha-quickfix2](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.02-Alpha-quickfix2/skyatlas-v0.02-Alpha-quickfix2%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.03-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.03-Alpha/skyatlas-v0.03-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -29,9 +29,13 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Themes](screenshots/03.jpg)
 
-- **Themes** for menus, tooltips and the screen: four dragon frames, a classic one and one without a frame, or your own colors and opacity. Dragon frames can move, with flames, sparks and light.
+- **Themes** for menus, tooltips and the screen: five dragon frames (the Black Dragon's is the newest), a classic one and one without a frame, or your own colors and opacity. Dragon frames can move, with flames, sparks and light.
 - **Theme screen** (`/sa theme`): it opens over the game and shows each theme as you pick it. Save, name, copy and paste your own.
 - Share a theme with `/sa theme export` and `/sa theme import`.
+- **A setup with a live preview** the first time you play, and any time with `/sa setup`: how much is on, what you play, your theme, your screen, and items and menus. Every click is seen at once beside it.
+- **Share all your settings** as one text, with the places of the boxes and your highlights: "Copy all my settings" on the first settings page, or `/sa settings copy` and `/sa settings paste`. `/sa settings undo` brings yours back.
+- A chat line tells you when a newer SkyAtlas is out for your Minecraft, with a click to its page. Nothing is downloaded by itself.
+- A chat line tells you when a newer version is out. It asks GitHub for the list of versions, sends nothing about you, and can be turned off.
 
 ## Item tooltip
 
@@ -175,6 +179,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - Pick one of forty mutations. The layout with the most empty slots it can sprout on is worked out for you.
 - See the plants and soil it needs, a map of the layout, and how many sprout each cycle.
 - The layout is drawn on the Greenhouse itself: the plant's color on each slot, green for the slots that stay empty, red where the soil is wrong.
+- The plants still to put down and the mutations that will sprout stand see-through in their places **(new)**. A slot's box goes away once the right plant is there, a wrong crop turns red, and a counter shows how many are planted.
+- Sort mutations by profit or setup cost, see how soon a layout pays for itself, and use a shopping list that counts your inventory, sacks and what is planted.
 
 - **DNA sequencing solver:** outlines the two strands to swap next, in the fewest moves.
 
@@ -245,7 +251,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Marked places:** campfires, beehives, Rockmite mounds with their hits, Scrappy's food, and Snoozle and Troodon walls.
 - **Alerts:** a Sparkling critter, a Macaw, an empty Birdfeeder, the cold and a new Starlyn Contest. The Sparkling and Macaw alerts have melodies of their own; text, color, size and volume are yours to set.
 - **Sparkling critters:** a gold highlight, a line for the party, and a collection of those you caught (`/sa sparkling`).
-- **Worth catching:** the price over each critter in sight, a frame on the best one, and a box with the best of the biome.
+- **Worth catching:** the price over each critter in sight, on Moonglade Marsh and Torrhus Canyon too, a glow color of its own for the best one if you want it, and a box with the best of the biome.
 - **Critter times:** your best, last and median time for each critter.
 - **Party:** who is in which biome and what they finished, shared through party chat. Off at first.
 - **Escaped critters (new):** a mark where one that broke out of your capsule was last seen.
@@ -306,7 +312,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Diana (new):** burrows in sight, a guess of the next one, and rare creature alerts, also for the party.
 - **Carnival (new):** where to dig in Fruit Digging and the bomb risk, Zombie Shootout targets, and yellow fish in Catch a Fish.
 
-- **Experimentation Table:** help for Chronomatron, Ultrasequencer and Superpairs, with wrong clicks held back. Superpairs cards you have turned show their price or XP, and an alert tells when you have the most extra clicks.
+- **Experimentation Table:** help for Chronomatron, Ultrasequencer and Superpairs. Wrong clicks can be held back, if you turn that on. Superpairs cards you have turned show their price or XP, and an alert tells when you have the most extra clicks.
 
 ## Warp map
 
@@ -361,7 +367,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 ## Profile viewer
 
-- **`/pv`** or **`/pv <name>`** opens a player's SkyBlock profile in the game **(new)**: net worth and what it is made of, skills, slayers, dungeons, inventories and bags, pets, accessories and those missing, museum, collections, mining, bestiary and Crimson Isle.
+- **`/pv`** or **`/pv <name>`** opens a player's SkyBlock profile in the game **(new)**: net worth and what it is made of, skills, slayers, dungeons, inventories and bags, pets, accessories and those missing, museum, collections, mining, foraging with the Heart of the Forest, bestiary, Crimson Isle and the Rift. Click a skill for what belongs to it; hover a line for its details.
 - You need no API key. The data comes from [SkyCrypt](https://sky.shiiyu.moe) through SkyAtlas's own server, and a click on "Data from SkyCrypt" opens the player's page there.
 - If you allow it, your own museum and accessories are filled in once a day the same way. Off at first.
 
@@ -392,11 +398,17 @@ Only you see these.
 | `/sa museum`, `/sa accessories` | Cheapest museum XP and Accessory Power |
 | `/pv`, `/pv <name>` | Profile viewer |
 | `/sa theme` | Themes |
+| `/safarimenu` | Safari history, trips, critter times and Sparkling critters |
 | `/sa sparkling` | Your Sparkling critters |
+| `/thememenu`, `/hudmenu`, `/tooltipmenu`, `/highlightmenu`, `/waypointmenu`, `/warpmenu`, `/itemsmenu`, `/recipemenu`, `/buttonmenu`, `/remindmenu` | Each opens its menu |
+| `/flipsmenu` | Bazaar and NPC flips |
+| `/handmenu`, `/helditemmenu`, `/armormenu` | How your hand, held items and armor look |
 | `/ca`, `/cp`, `/cg` | All, party or guild chat |
 | `/sa remind` | Reminders |
 | `/sa glow`, `/highlight <mob>` | Highlights |
 | `/sa theme export`, `/sa theme import` | Share a theme |
+| `/sa setup` | The setup, with a live preview |
+| `/sa settings copy`, `/sa settings paste`, `/sa settings undo` | Share all your settings, or go back |
 | `/sanav <NPC>` | The way to an NPC |
 
 ## Requirements
