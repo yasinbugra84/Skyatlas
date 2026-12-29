@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.02-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.02-Alpha/skyatlas-v0.02-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.02-Alpha-quickfix1](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.02-Alpha-quickfix1/skyatlas-v0.02-Alpha-quickfix1%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -346,7 +346,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 ![Chat](screenshots/38.jpg)
 
 - **Tabs:** All, Party, Guild, Private, Co-op and System. They can switch the channel too.
-- Repeated messages are merged, and spam such as sack, stash and catch lines can be hidden or shortened.
+- Repeated messages are merged, and spam such as sack, stash and catch lines can be hidden or shortened. In the Critter Safari each kind of line has its own switch: mounds, walls, Chuckwalla, Shyworm and more.
 - Copy a message with a right click, with or without its colors.
 - Command shortcuts of your own, ready ones for menus and warps, and **Tab** for the names of friends and players you messaged.
 - **Reminders** of your own (`/sa remind`), for Kat with a button to call them, and for your stash.

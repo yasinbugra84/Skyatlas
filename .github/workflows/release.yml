@@ -1,0 +1,40 @@
+name: Release
+on:
+  push:
+    tags: ["v0.02-Alpha-quickfix1"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Publish the jar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GH_REPO.git" repo
+          cd repo
+          echo "572ef95a18aedf77761de34800df4262adbc99e8f6b292ea32aab9090bc36fd3  download/skyatlas-v0.02-Alpha-quickfix1+mc26.3.jar" | sha256sum -c -
+          cat > ../notes.md <<'NOTES'
+          **A small fix on top of v0.02-Alpha.**
+
+          ## Better
+
+          - The scoreboard is narrower. The candy, mayor and forge lines no longer make it wider.
+          - "Hide Safari chat spam" has a switch for more kinds of lines:
+            - Hidden at first: Rockmite mounds, Snoozle walls, the Chuckwalla running away, the Shyworm fleeing, and biome sounds such as "Something stirs in the Haunted Biome".
+            - Shown at first: birds at the Birdfeeder, Scrappy's armor and food, critters you find (Gimmiegold, Duplico, Bloodbat, a Rockmite in a mound), the Doomspiral's candles, and capsules that do not work on a creature.
+          - Hidden lines still count for the Safari box, timers and alerts.
+
+          ## Fixed
+
+          - The "Birdfeeder is empty!" alert no longer comes after every bird. While a friend is at the Birdfeeder it waits for the next bird first, because the game does not say what they put in.
+          - The same alert now also comes when you have no food on you. This can be turned off.
+
+          For everything new since v0.01-Alpha, see the [v0.02-Alpha notes](https://github.com/yasinbugra84/SkyAtlas/releases/tag/v0.02-Alpha).
+
+          Needs Fabric Loader 0.20.1 or newer, Fabric API and Java 25. Found a bug? Report it at https://github.com/yasinbugra84/SkyAtlas/issues with what you were doing and your `latest.log`.
+          NOTES
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "SkyAtlas $GITHUB_REF_NAME" --notes-file ../notes.md "download/skyatlas-v0.02-Alpha-quickfix1+mc26.3.jar"
