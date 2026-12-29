@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.02-Alpha-quickfix1](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.02-Alpha-quickfix1/skyatlas-v0.02-Alpha-quickfix1%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.02-Alpha-quickfix2](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.02-Alpha-quickfix2/skyatlas-v0.02-Alpha-quickfix2%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
