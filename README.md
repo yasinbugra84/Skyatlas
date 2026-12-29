@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.03-Alpha-quickfix1](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.03-Alpha-quickfix1/skyatlas-v0.03-Alpha-quickfix1%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.04-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.04-Alpha/skyatlas-v0.04-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -32,7 +32,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 - **Themes** for menus, tooltips and the screen: five dragon frames (the Black Dragon's is the newest), a classic one and one without a frame, or your own colors and opacity. Dragon frames can move, with flames, sparks and light.
 - **Theme screen** (`/sa theme`): it opens over the game and shows each theme as you pick it. Save, name, copy and paste your own.
 - Share a theme with `/sa theme export` and `/sa theme import`.
-- **A setup with a live preview** the first time you play, and any time with `/sa setup`: how much is on, what you play, your theme, your screen, and items and menus. Every click is seen at once beside it.
+- **A setup with a live preview** the first time you play, and any time with `/sa setup`: how much is on, what you play and which parts of it, your theme, the place and size of your boxes, items and menus, the chat and alerts, and your keys. Every click is seen at once beside it.
 - **Share all your settings** as one text, with the places of the boxes and your highlights: "Copy all my settings" on the first settings page, or `/sa settings copy` and `/sa settings paste`. `/sa settings undo` brings yours back.
 - A chat line tells you when a newer SkyAtlas is out for your Minecraft, with a click to its page. Nothing is downloaded by itself.
 - A chat line tells you when a newer version is out. It asks GitHub for the list of versions, sends nothing about you, and can be turned off.
@@ -48,7 +48,8 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 - **Upgrades:** stars and master stars with the cost of the missing ones, recombobulator, books, gemstone slots, drill and rod parts.
 - **Pets:** stats now and at the maximum level, total XP, held item, candy and Pet Score.
 - **Museum:** whether the item is donated, and the XP it gives.
-- **Quality** of a dungeon drop, out of 50, and the day the item was obtained **(new)**.
+- **Quality** of a dungeon drop, out of 50 **(new)**, and the day the item was created.
+- Two styles: **Modern** with boxes and pictures, or **Classic** as plain text, no wider than the game's own lines.
 - Stat icons and colors of your own, a rarity-colored background and frame, and long tooltips that scroll.
 
 ## Items in slots
@@ -68,13 +69,17 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 - **Craft cost** and profit, with unit prices, down to the raw materials.
 - **Worth of a container:** a chest, a backpack, your inventory or both sides of a trade.
 - Crafted Minions on screens of their own, with the cost of each tier.
-- Coins per bit in the Bits Shop.
+- Coins per bit in the Bits Shop, with all items sold for bits listed beside every page.
 
 ## Bazaar
 
 ![Bazaar](screenshots/07.jpg)
 
 - **Your orders** colored: first in line, shared or outbid, and gold when filled. Each of the four colors is yours to choose. A chat line tells when one falls behind or is filled, and a click on it opens your orders.
+- **Sales history:** what you sold today, in 7 or in 30 days, item by item and day by day, from the Bazaar and the Auction House (`/sales`).
+- **Order summary** beside your orders: coins still on sale and ready to claim, and how many orders are first in line or behind.
+- **Selling cheap?** A warning before you place a sell offer far under the median price.
+- **Your own BINs** marked in Manage Auctions when somebody asks less.
 - **Search screen** with item icons, suggestions and recent searches, in place of the sign. It also works for the Auction House and the Museum. Recent searches stay beside the Bazaar, one click away.
 - **Number box** in place of the amount and price signs, and a "max order" button.
 - The daily limit and what is left of it.
@@ -101,6 +106,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 - **Museum:** the missing donations that give XP most cheaply, and what the next milestones cost.
 - **Accessories:** the cheapest ways to more Accessory Power, up to a target you type in. Upgrades count only the material you still need, and recombobulators can be included.
+- **You already have it:** both lists first show what of the missing items lies in your own storage, and take you to it.
 - **Power Stones:** the ones you have not learned, with what they cost to learn.
 - **Reforges:** what each reforge gives the item, with the price of its stone. Sort them by any stat.
 
@@ -124,6 +130,8 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 - Your equipment beside the player, and command buttons of your own around the inventory or every menu, in rows above and below and columns at both sides.
 - **Protection:** favorite items that cannot be dropped, sold, traded or salvaged, and locked slots. The drop key still works for class abilities in dungeons.
+- **Restock list:** how many of an item you want on you. One click takes what is missing out of your sacks.
+- **Linked slots:** tie a hotbar slot to an inventory slot, then Shift + click swaps the two.
 - **Item log:** what came in and went out, with sacks and fusions.
 - **Anvil helper:** books that can be combined are marked.
 - The mouse stays where it was between menus, and potion effects beside the inventory can be hidden.
@@ -135,7 +143,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 - **Recipe browser** for every item: recipes, uses and drops in one place, with **R** and **U** on any item. It opens from the green recipe book too.
 - **Item list** beside menus, with categories, search and bookmarks. A double click on the search box highlights the matches in the open menu.
-- **Craft helper:** the whole tree of an item, what you own and what is missing. Pin it to the screen.
+- **Craft helper:** the whole tree of an item, what you own and what is missing. Pin it to the screen. Every missing ingredient says where it is, with a button to your sacks, your storage, the Bazaar or the Auction House.
 - After a Supercraft, a chat button takes the item from your sacks.
 - `/wiki` opens the page of the item in your hand.
 
@@ -168,6 +176,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Composter:** what is in it, when it runs out, an alert when it is empty, and the cheapest things to fill it with.
 
 - **Visitors:** what they ask for against what you own, the cost of the rest, and the coins per brass.
+- **Rare visitor gifts:** a rare gift turns the offer gold, and refusing it takes two clicks.
+- **Crop milestones:** when your crop's next milestone comes at your pace.
 - Accept Offer turns green or red, by whether the offer is worth it. A recipe button stands in the middle.
 - A shopping list beside the Bazaar, with the amount filled in, and a warning when the queue is full.
 
@@ -180,6 +190,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - Pick one of forty mutations. The layout with the most empty slots it can sprout on is worked out for you.
 - See the plants and soil it needs, a map of the layout, and how many sprout each cycle.
 - The layout is drawn on the Greenhouse itself: the plant's color on each slot, green for the slots that stay empty, red where the soil is wrong.
+- Growing mutations the mod does not know can be named with a key, once for each look.
 - The plants still to put down and the mutations that will sprout stand see-through in their places **(new)**. A slot's box goes away once the right plant is there, a wrong crop turns red, and a counter shows how many are planted.
 - Sort mutations by profit or setup cost, see how soon a layout pays for itself, and use a shopping list that counts your inventory, sacks and what is planted.
 
@@ -227,7 +238,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - A large bobber timer, and a line when the Flash enchant pulls a fish in at once.
 - Titles and sounds for rare sea creatures, your own and nearby ones. Choose which.
-- **Hotspots:** their edge as a clean ring, the direction of the Hotspot Radar, and a chat line with the buff and a button to share it.
+- **Hotspots:** their edge as a clean ring, the exact place the Hotspot Radar points to, from one use, and a chat line with the buff and a button to share it.
+- **Golden Fish:** an alert when one surfaces, and how many more hooks it takes.
 - The area of the Totem of Corruption, off at first, and its time left.
 - Trophy fish by tier, with those you have never caught.
 - Sea creature messages shortened to the name.
@@ -293,6 +305,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Puzzles:** Three Weirdos, Quiz, Higher Or Lower, Tic Tac Toe, Creeper Beams, Ice Fill, Ice Path, Boulder, Water Board and Teleport Maze. The next step is marked, nothing is clicked.
 - **Floor VII:** where the Wither King's dragons come. Terminals and devices **(new)**, with wrong clicks held back.
 
+- **Kuudra helpers (new):** the supply crates in sight and the spots they go to, a small map, a ring for the pearl throw with the moment to throw, which crate is missing and what to take instead, how far the Ballista is built, when to stun, and the time of each phase against your best. Off or on one by one under Experimental > Kuudra.
 - **Reward chests:** the profit of each Dungeon and Kuudra chest, with or without the key, and the best one marked.
 - **Croesus:** runs colored by whether they are opened or worth a key, with the profit of each chest on hover.
 - **Party Finder:** groups as cards with levels and missing classes, colored by whether you can join.
@@ -327,7 +340,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Routes** with a line to the next point, a counter, lap times, and recording while you walk.
 - Import from Skyblocker, Skytils and ColeWeight codes. Coordinates in chat become waypoints with a click.
 - Fairy Souls you have not found, and the walk to any NPC with `/sanav <NPC>`.
-- **Highlights:** mobs and blocks by type, name or a key, with outline, fill, hitbox, color and distance. Variants such as Corrupted and Runic can have colors of their own. Party members too, with their names.
+- **Highlights:** mobs and blocks by type, name or a key, with outline, fill, hitbox, color, strength and distance. `/highlight` shows them as tiles with a live preview, and changes one, a group or a whole page at once. Variants such as Corrupted and Runic can have colors of their own. Party members too, with their names.
 
 ## Scoreboard, tab list and bars
 
@@ -336,13 +349,13 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Scoreboard** as a clean panel with icons, progress bars, short numbers and what your purse just changed by.
 - **Added lines:** commissions, Forge, Sky Mall, Fetchur and Puzzler, God Potion, Booster Cookie, Century Cakes, mayor and minister, bits still to get, Garden level and crop milestone.
 - **Events:** the next ones with their times, each with a switch of its own, and Jacob's contest with its crops, your pace and the medal you would get.
-- **Your party (new):** each member's head, the leader's crown, and who is in your lobby. Needs the Hypixel Mod API mod.
-- Your computer's clock, if you like **(new)**.
+- **Your party:** each member's head, the leader's crown, and who is in your lobby. Needs the Hypixel Mod API mod.
+- Your computer's clock, if you like.
 - Alerts when a buff is over or has an hour left.
 
 ![Tab list](screenshots/37b.jpg)
 
-- **Tab list** in columns with bars and short numbers, and each player's head before their name **(new)**.
+- **Tab list** in columns with bars and short numbers, and each player's head before their name.
 
 ![Bars](screenshots/37c.jpg)
 
@@ -359,18 +372,20 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Reminders** of your own (`/sa remind`), for Kat with a button to call them, and for your stash.
 - Chat size, width and height.
 - Smooth scrolling, with a bar you can drag.
-- The writer's head before their name **(new)**. Chat Heads, if you use it, keeps drawing its own.
+- The lines of dashes round Hypixel's messages can be hidden, with a switch for each kind of message.
+- The writer's head before their name. Chat Heads, if you use it, keeps drawing its own.
 - `/ca`, `/cp` and `/cg` switch to all, party or guild chat, or send one message there.
+- **Click a player's name** in the open chat for their profile, as `/pv` shows it.
 - Coordinates in chat get a map pin: a click makes a waypoint.
 - Keys for up to ten commands of your own **(new)**.
 - A sound for private messages, with eight to choose from.
-- After a kick from SkyBlock, the 60 seconds until you can join again **(new)**.
+- After a kick from SkyBlock, the 60 seconds until you can join again.
 
 ## Profile viewer
 
-- **`/pv`** or **`/pv <name>`** opens a player's SkyBlock profile in the game **(new)**: net worth and what it is made of, skills, slayers, dungeons, inventories and bags, pets, accessories and those missing, museum, collections, mining, foraging with the Heart of the Forest, bestiary, Crimson Isle and the Rift. Click a skill for what belongs to it; hover a line for its details.
+- **`/pv`** or **`/pv <name>`** opens a player's SkyBlock profile in the game: net worth and what it is made of, skills, slayers, dungeons, inventories and bags, pets, accessories and those missing, museum, collections, mining, foraging with the Heart of the Forest, bestiary, Crimson Isle and the Rift. Click a skill for what belongs to it; hover a line for its details.
 - You need no API key. The data comes from [SkyCrypt](https://sky.shiiyu.moe) through SkyAtlas's own server, and a click on "Data from SkyCrypt" opens the player's page there.
-- If you allow it, your own museum and accessories are filled in once a day the same way. Off at first.
+- If you allow it, your own museum, accessories, bestiary, ender chest, backpacks, pets, equipment and loadouts are filled in the same way when you join, once an hour at most. What the game's own menus show always comes first. Off at first.
 
 ## Cosmetics and visuals
 
@@ -403,6 +418,7 @@ Only you see these.
 | `/sa sparkling` | Your Sparkling critters |
 | `/thememenu`, `/hudmenu`, `/tooltipmenu`, `/highlightmenu`, `/waypointmenu`, `/warpmenu`, `/itemsmenu`, `/recipemenu`, `/buttonmenu`, `/remindmenu` | Each opens its menu |
 | `/flipsmenu` | Bazaar and NPC flips |
+| `/sales` | What you sold, by item and by day |
 | `/handmenu`, `/helditemmenu`, `/armormenu` | How your hand, held items and armor look |
 | `/ca`, `/cp`, `/cg` | All, party or guild chat |
 | `/sa remind` | Reminders |
@@ -425,7 +441,7 @@ Only you see these.
 - Item list and recipes: the [NotEnoughUpdates repository](https://github.com/NotEnoughUpdates/NotEnoughUpdates-REPO), MIT
 - Shard fusion recipes: [SkyShards](https://github.com/Campionnn/SkyShards), MIT
 - Lowest BIN prices: the lists of [Skyblocker](https://hysky.de) and tricked.pro
-- Dungeon room names and Creeper Beams pairs: [Odin](https://github.com/odtheking/Odin), BSD 3-Clause
+- Dungeon room names, Creeper Beams pairs and Kuudra's supply places: [Odin](https://github.com/odtheking/Odin), BSD 3-Clause
 
 ## Bugs and ideas
 
