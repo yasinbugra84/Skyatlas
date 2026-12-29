@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.03-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.03-Alpha/skyatlas-v0.03-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.03-Alpha-quickfix1](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.03-Alpha-quickfix1/skyatlas-v0.03-Alpha-quickfix1%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -48,6 +48,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 - **Upgrades:** stars and master stars with the cost of the missing ones, recombobulator, books, gemstone slots, drill and rod parts.
 - **Pets:** stats now and at the maximum level, total XP, held item, candy and Pet Score.
 - **Museum:** whether the item is donated, and the XP it gives.
+- **Quality** of a dungeon drop, out of 50, and the day the item was obtained **(new)**.
 - Stat icons and colors of your own, a rarity-colored background and frame, and long tooltips that scroll.
 
 ## Items in slots
