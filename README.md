@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.05-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.05-Alpha/skyatlas-v0.05-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.05-Alpha-quickfix1](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.05-Alpha-quickfix1/skyatlas-v0.05-Alpha-quickfix1%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -382,6 +382,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - `/ca`, `/cp` and `/cg` switch to all, party or guild chat, or send one message there.
 - **Click a player's name** in the open chat for their profile, as `/pv` shows it.
 - Coordinates in chat get a map pin: a click makes a waypoint.
+- **Chat commands (new, off by default):** your party writes `!w` and, if you lead it, your mod warps everyone. Also `!f7`, `!m7`, `!t5`, `!allinvite`, `!dt`, `!coords`, `!ping`, `!tps`, `!cf`, `!8ball` and more, in party, co-op, guild or private chat. You choose which ones others may use; `!help` lists them.
 - Keys for up to ten commands of your own **(new)**.
 - A sound for private messages, with eight to choose from.
 - After a kick from SkyBlock, the 60 seconds until you can join again.
