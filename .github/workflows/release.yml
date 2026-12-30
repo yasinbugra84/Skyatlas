@@ -1,0 +1,59 @@
+name: Release
+on:
+  push:
+    tags: ["v0.05-Alpha"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Publish the jar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GH_REPO.git" repo
+          cd repo
+          echo "1112f4c4aec380c428518c5261a66c38fd5b649342f4b9cee5c5f6baf1628855  download/skyatlas-v0.05-Alpha+mc26.3.jar" | sha256sum -c -
+          cat > ../notes.md <<'NOTES'
+          **One count for every profit tracker, places shared with your lobby, runes and essence in the item menu, and many fixes.**
+
+          ## New
+
+          - **Shared with your lobby** (Settings > Experimental, both off by default): Crystal Hollows places and Hoppity eggs that other SkyAtlas players in your lobby found show for you, and yours for them. While on, SkyAtlas's server is told your Minecraft account, the lobby's code and the coordinates of those places or eggs. The other players do not see who found them.
+          - **Highlighted items** (Settings > Experimental > Items and storage): the items on your list always glow in your inventory, chests, ender chest and backpacks, each in its own color. Press **Y** over an item to add it or take it off, or open the list from the settings.
+          - **Essence in the item menu:** a tab of its own with all your essence and what it is worth.
+          - **Runes in the item menu and the sack panel**, by level, with amounts and prices. Open each page of the Rune Sack once.
+          - **Tab after `/gfs` and `/getfromsacks`** completes the items in your sacks, then how many (Experimental).
+          - **Stats Tuning:** how many points each stat has, where a stack's count goes (Experimental).
+
+          ## Changed
+
+          - **Out of Experimental:** the Tarantula's "Kill the hatchlings" alert, now in the Slayer settings.
+          - **All profit trackers count from the same source as the item log now**, so both show the same numbers. Every item stands in the form it came in, enchanted or not, and the mining, fishing, foraging, Garden and slayer trackers count essence and shards too. Your totals are kept.
+          - **Stash reminders**: Hypixel's two messages about stashed items and materials are now one short line; click a part to pick that up. Can be turned off in the Chat settings.
+          - **Stack prices** now stand in a row of their own under every price (Insta Buy, Insta Sell, lowest BIN, medians and NPC), and are on **Shift** by default.
+
+          ## Fixed
+
+          - Essence from fishing treasures and Tree Gifts shows in the item log.
+          - Items taken from your sacks with `/gfs` no longer count as profit in any tracker.
+          - **Foraging trackers:** Helixis, Figstone and Mangcore show only when you really got one; before, a single Helixis turned the whole count into Helixis.
+          - The equipment beside your character is up to date sooner and right after a loadout change, also for loadouts you gave a name. What no menu has shown yet comes from your SkyCrypt profile. The Rift's equipment is kept apart.
+          - Different runes in your inventory and storage no longer add up to one row in the item menu.
+          - The favorite star no longer shows in the Loadouts menu.
+          - Runes that go straight into the Rune Sack now show in the item pickup log.
+          - Rune tooltips show the lowest BIN and the median price of that rune at its level, not only the NPC price.
+          - **Keys in menus**: a very short tap is no longer missed (restock J, highlight Y, slot link H and all other SkyAtlas keys).
+          - **Restock and craft helper**: a click right after another /gfs is sent a moment later instead of being dropped, and no longer refused when the sack count SkyAtlas knew was old.
+          - **Waypoint pin in chat**: a click now counts right beside the pin too, and when a new message moves the chat just as you click.
+          - **Storage view**: backpacks and Ender Chest pages you never opened now show as "Not seen yet: click to open" right away, without going to Hypixel's Storage menu first.
+          - **Gifts box**: North Stars have a row of their own; they were hidden at the end of the item list.
+          - **Players not gifted yet:** the highlight now knows from the chat whom you gave a gift, no matter how far away they are. Gifts from earlier this season are read from your old logs.
+          - **Classic tooltip:** a price always stays beside its label; what does not fit goes in the row below.
+
+          Needs Fabric Loader 0.20.1 or newer, Fabric API and Java 25. Found a bug? Report it at https://github.com/yasinbugra84/SkyAtlas/issues with what you were doing and your `latest.log`.
+          NOTES
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "SkyAtlas $GITHUB_REF_NAME" --notes-file ../notes.md "download/skyatlas-v0.05-Alpha+mc26.3.jar"

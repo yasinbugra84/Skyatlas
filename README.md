@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.04-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.04-Alpha/skyatlas-v0.04-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.05-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.05-Alpha/skyatlas-v0.05-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -114,7 +114,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Everything you own](screenshots/11.jpg)
 
-- **Everything you own on one screen** (`/sa items`): sacks, ender chest, backpacks, inventory, pets, shards, accessory bag, museum and island chests. Search it, sort it, see values and where each item is.
+- **Everything you own on one screen** (`/sa items`): sacks, runes, essence, ender chest, backpacks, inventory, pets, shards, accessory bag, museum and island chests. Search it, sort it, see values and where each item is.
 
 ![Ender chest and backpacks](screenshots/12.jpg)
 
@@ -123,6 +123,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 ![Sacks](screenshots/12b.jpg)
 
 - **Sacks:** the most valuable items beside them. Left-click shows where an item is, right-click takes it out.
+- **Tab after `/gfs` (new):** completes the items in your sacks, then how many.
 
 ## Inventory
 
@@ -130,9 +131,11 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 - Your equipment beside the player, and command buttons of your own around the inventory or every menu, in rows above and below and columns at both sides.
 - **Protection:** favorite items that cannot be dropped, sold, traded or salvaged, and locked slots. The drop key still works for class abilities in dungeons.
+- **Highlighted items (new):** the items on your list always glow in your inventory, chests, ender chest and backpacks, each in its own color. Press **Y** over an item to add it or take it off.
+- **Stats Tuning (new):** how many points each stat has, on the stat itself.
 - **Restock list:** how many of an item you want on you. One click takes what is missing out of your sacks.
 - **Linked slots:** tie a hotbar slot to an inventory slot, then Shift + click swaps the two.
-- **Item log:** what came in and went out, with sacks and fusions.
+- **Item log:** what came in and went out, with sacks, essence and fusions.
 - **Anvil helper:** books that can be combined are marked.
 - The mouse stays where it was between menus, and potion effects beside the inventory can be hidden.
 - A key to open the Loadouts menu, and one for each loadout in it, written on the loadout.
@@ -151,7 +154,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Trackers](screenshots/15.jpg)
 
-Each tracker shows its time, coins per hour, the items with their worth, and a total. It counts the session and the whole profile, and one button switches between Instant Sell and Sell Order prices. Trackers can pause while you are AFK, and hide on another island until you gain something there. The Slayer box goes away when you stop fighting. Your own gear is never counted as a drop.
+Each tracker shows its time, coins per hour, the items with their worth, and a total. It counts the session and the whole profile, and one button switches between Instant Sell and Sell Order prices. Trackers can pause while you are AFK, and hide on another island until you gain something there. The Slayer box goes away when you stop fighting. Your own gear is never counted as a drop. All of them count from the same source as the item log, each item in the form it came in, with essence and shards.
 
 | Area | Trackers |
 | --- | --- |
@@ -216,6 +219,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 ## Mining
 
 - **Crystal Hollows map** with the places found, also from coordinates in chat, their waypoints, and treasure chests marked with a line to them.
+- **Share Crystal Hollows places** (Experimental, off by default): places other SkyAtlas players in your lobby found show on your map, and yours on theirs. While on, SkyAtlas's server is told your Minecraft account, the lobby's code and the places' coordinates; the others do not see who found a place.
 - **Solvers:** Metal Detector, Wishing Compass, Fossil Excavator, Puzzler and Fetchur.
 - **Commissions:** progress on the scoreboard, colors in the menu, an alert when one is done, and waypoints to Emissaries and places.
 - **Glacite Mineshafts:** the shaft's kind, corpse places, the profit of each corpse, a shaft counter and a cold warning.
@@ -277,7 +281,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Voidgloom:** beams, beacons, Yang Glyphs and Nukekubi skulls made clear, with timers, phases in big letters, and shield, Soulcry and weapon reminders.
 - **Blaze:** which dagger the Hellion Shield needs, fire pits and fire pillars.
 - **Vampire:** Mania timer, Twinclaws warning and Steak Stake reminder.
-- **Sven and Tarantula:** the possessed chief of the Packmaster, Egg Sacs with hits left, hatchlings, and when the boss is invincible.
+- **Sven and Tarantula:** the possessed chief of the Packmaster, Egg Sacs with hits left, hatchlings, when the boss is invincible, and an alert to kill the hatchlings.
 - **Revenant:** Atoned Horror TNT timers.
 - **Cocoons:** a warning and the time left.
 - XP to the next level, the RNG Meter, and the sounds of angry mobs muted.
@@ -320,6 +324,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **Chocolate Factory:** the best upgrade, production, what was made while you were away, each rabbit's level on it, and alerts for the barn, the Time Tower, stray rabbits and the Rabbit Hitman.
 - **Hoppity:** eggs in sight, and the rabbits you are missing.
+- **Share Hoppity eggs** (Experimental, off by default): the same for the eggs found in your lobby, with the same three things told to the server.
 - **Gifts:** players you have not gifted yet, without ironman players if you like.
 - **Year of the Seal:** where the Bouncy Beach Ball comes down, and how often you bounced it.
 - **Jerry's Workshop (new):** Frozen Treasures highlighted.
