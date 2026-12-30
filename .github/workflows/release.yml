@@ -1,7 +1,7 @@
 name: Release
 on:
   push:
-    tags: ["v0.05-Alpha-quickfix1"]
+    tags: ["v0.05-Alpha-quickfix2"]
 permissions:
   contents: write
 jobs:
@@ -16,25 +16,16 @@ jobs:
         run: |
           git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GH_REPO.git" repo
           cd repo
-          echo "8c5e71402f0a386766faec1da55ceb517386d78799264f50ca03a7e0ce789fbd  download/skyatlas-v0.05-Alpha-quickfix1+mc26.3.jar" | sha256sum -c -
+          echo "f6d7d3675aaa6c4415ba63d839be74a67f357ccc20d002ef2b7fe8a5be447a9e  download/skyatlas-v0.05-Alpha-quickfix2+mc26.3.jar" | sha256sum -c -
           cat > ../notes.md <<'NOTES'
-          **Chat commands and small fixes on top of v0.05-Alpha.**
-
-          ## New
-
-          - **Chat commands** (Experimental, off by default): your party writes `!w` and, if you lead it, your mod warps everyone. Also `!f7`, `!m7`, `!t5`, `!allinvite`, `!dt`, `!coords`, `!ping`, `!tps`, `!cf`, `!8ball` and more, in party, co-op, guild or private chat. You choose which ones others may use, and `!help` lists them.
-
-          ## Changed
-
-          - **Highlights** now reach 128 blocks by default instead of 32. A distance you chose yourself stays.
+          **A small fix on top of v0.05-Alpha-quickfix1.**
 
           ## Fixed
 
-          - **Reindrake:** its health bar shows, counted in hits, and also while it flies far away. Bosses show their bar from further off too.
-          - **Supercraft:** the line with the button to take the items from your sacks also shows when you never opened that sack's menu.
+          - **Reindrake:** its health bar no longer jumps back to full when it flies away from you. It now shows the exact health left out of 2,500.
 
           For everything new in v0.05, see the notes of [v0.05-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/tag/v0.05-Alpha).
 
           Needs Fabric Loader 0.20.1 or newer, Fabric API and Java 25. Found a bug? Report it at https://github.com/yasinbugra84/SkyAtlas/issues with what you were doing and your `latest.log`.
           NOTES
-          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "SkyAtlas $GITHUB_REF_NAME" --notes-file ../notes.md "download/skyatlas-v0.05-Alpha-quickfix1+mc26.3.jar"
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "SkyAtlas $GITHUB_REF_NAME" --notes-file ../notes.md "download/skyatlas-v0.05-Alpha-quickfix2+mc26.3.jar"
