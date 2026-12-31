@@ -1,0 +1,57 @@
+name: Release
+on:
+  push:
+    tags: ["v0.06-Alpha"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Publish the jar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GH_REPO.git" repo
+          cd repo
+          echo "60a154b31c7ccd4edccefd88aa059fabc7df07ba18b329b72645503f4006e2cd  download/skyatlas-v0.06-Alpha+mc26.3.jar" | sha256sum -c -
+          cat > ../notes.md <<'NOTES'
+          **Helpers for the seven Dojo tests, a new Sven Packmaster V helper, a Greenhouse timer, and many fixes.**
+
+          ## New
+
+          - **Dojo** (Settings > Experimental > Dojo): a helper for each of Master Tao's seven tests, each with a switch of its own, and a box with the time left, your points and rank, your best, and how far the next belt is.
+          - **Sven Packmaster V:** tells which Alpha Chief the boss is in by what that Chief does, and marks one thing at a time: the Chief to hit, or the boss while it can be hurt, with a line to it. Big words tell you when to hit, when to wait, and when to right click with the Pooch Sword on your hotbar while the boss has Bloodfrenzy. A name with "?" is a guess.
+          - **Greenhouse timer:** look at a plant once with the Plant Diagnostics Tool, and a box on the Garden shows when it is ready, with an alert on any island. Plants low on water are counted too.
+          - **Pest gear reminder** (Experimental): says when to put on your pest loadout and when to go back to your farming one. Name the two loadouts in the settings first.
+          - **Garden home keys** (Experimental): on the Garden, **Z** sets your home where you stand and **X** takes you back to it.
+          - **Voidgloom** (Experimental): beacons, skulls and lasers of other players' bosses are left out, and a timer over the crosshair shows when Soulcry ends.
+          - **Median price in the profit trackers:** the "$" button now also counts at the median over the days you choose.
+          - **A profit book for each slayer boss.** Your old total is kept under "All slayers".
+          - **Missing tab widget warning** (Experimental): says in chat when the tab list lacks a widget that a feature you have on is read from.
+          - **No white on the slot you point at**, for every menu (Settings > Visual, off by default).
+
+          ## Changed
+
+          - **Recipe browser:** drops show one in how many beside the percentage, as in "0.029% 1/3,448", and everything an item drops from stands in one list instead of on pages.
+          - **Slayer alerts** stand between two lines in their color.
+          - **Out of Experimental:** the crop milestone in the Garden tracker (now in the Farming settings) and the warning when selling cheap (Bazaar).
+          - **Skills, slayer XP, powder, pets and crop milestones** are read in one place each, so two boxes no longer show two different numbers.
+
+          ## Fixed
+
+          - **Greenhouse:** a planted Snoozling and Thunderling are known now, and a wide plant no longer turns the crop beside it red. The two lines of a slot's label no longer lie on each other.
+          - **Kuudra:** its health bar goes down as it is hit; it stood at 100% until the end.
+          - **Profit trackers:** an enchanted book you found stays counted after you open a menu, and a shard from a trap is counted once.
+          - **Scoreboard:** the visitors line no longer makes it wider, and a line without room goes on in the next one. The crop milestone shown was wrong at times.
+          - **Chat tabs:** Hypixel's answers, such as "You must be in a party to join the party channel!", show in the tab you clicked.
+          - **Bazaar:** the price of a new sell order was remembered 1% too low until you opened your orders.
+          - **Cocoons:** the countdown ended 0.4 seconds early.
+          - **Slayer:** the Atoned Horror is known when it spawns.
+          - The white square over the buttons of the Chocolate Factory is gone.
+
+          Needs Fabric Loader 0.20.1 or newer, Fabric API and Java 25. Found a bug? Report it at https://github.com/yasinbugra84/SkyAtlas/issues with what you were doing and your `latest.log`.
+          NOTES
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "SkyAtlas $GITHUB_REF_NAME" --notes-file ../notes.md "download/skyatlas-v0.06-Alpha+mc26.3.jar"

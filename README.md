@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.05-Alpha-quickfix2](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.05-Alpha-quickfix2/skyatlas-v0.05-Alpha-quickfix2%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.06-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.06-Alpha/skyatlas-v0.06-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -144,7 +144,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Recipes](screenshots/14.jpg)
 
-- **Recipe browser** for every item: recipes, uses and drops in one place, with **R** and **U** on any item. It opens from the green recipe book too.
+- **Recipe browser** for every item: recipes, uses and drops in one place, with **R** and **U** on any item. Drops show their chance and one in how many, and all an item drops from is in one list. It opens from the green recipe book too.
 - **Item list** beside menus, with categories, search and bookmarks. A double click on the search box highlights the matches in the open menu.
 - **Craft helper:** the whole tree of an item, what you own and what is missing. Pin it to the screen. Every missing ingredient says where it is, with a button to your sacks, your storage, the Bazaar or the Auction House.
 - After a Supercraft, a chat button takes the item from your sacks.
@@ -154,7 +154,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Trackers](screenshots/15.jpg)
 
-Each tracker shows its time, coins per hour, the items with their worth, and a total. It counts the session and the whole profile, and one button switches between Instant Sell and Sell Order prices. Trackers can pause while you are AFK, and hide on another island until you gain something there. The Slayer box goes away when you stop fighting. Your own gear is never counted as a drop. All of them count from the same source as the item log, each item in the form it came in, with essence and shards.
+Each tracker shows its time, coins per hour, the items with their worth, and a total. It counts the session and the whole profile, and one button switches between Instant Sell, Sell Order and median prices. Trackers can pause while you are AFK, and hide on another island until you gain something there. The Slayer box goes away when you stop fighting. Your own gear is never counted as a drop. All of them count from the same source as the item log, each item in the form it came in, with essence and shards.
 
 | Area | Trackers |
 | --- | --- |
@@ -163,7 +163,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 | Mining | Dwarven Mines, Crystal Hollows, Crystal Nucleus, Glacite Tunnels, gravel, sand, End Stone, Obsidian, Deep Caverns by layer |
 | Fishing | Water and lava apart, with sea creatures and Double Hooks |
 | Hunting | Shards, honey, Critter Safari |
-| Combat | Slayers, Zealots, Ender Nodes, dragons, Ghosts |
+| Combat | Slayers, each boss apart, Zealots, Ender Nodes, dragons, Ghosts |
 | Events and others | Rift, Mythological Ritual **(new)**, Trapper **(new)**, Frozen Treasures **(new)**, gifts |
 | Progress | Pet XP, skill XP, collections **(new)**: XP per hour and time to the next level |
 
@@ -173,8 +173,10 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **Plot map** beside the inventory: every plot with its pests, and a click teleports there.
 - **Pest alerts:** the plot in big letters, a sound, borders around infested plots and a key that warps there.
+- **Pest gear (new):** says when to put on your pest loadout and when to go back to your farming one.
 - **Pest hunting:** a beam where the vacuum's trail points, a timer for the next pest, and what each spray draws.
 - **Farming:** yaw and pitch, blocks per second, the right speed for each crop with an alert at the wrong one, and a mouse lock that can follow your farming tool.
+- **Home keys (new):** one key sets your Garden home where you stand, one takes you back to it.
 - **Vinyls** show the crop of the pest they call.
 - **Composter:** what is in it, when it runs out, an alert when it is empty, and the cheapest things to fill it with.
 
@@ -195,6 +197,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - The layout is drawn on the Greenhouse itself: the plant's color on each slot, green for the slots that stay empty, red where the soil is wrong.
 - Growing mutations the mod does not know can be named with a key, once for each look.
 - The plants still to put down and the mutations that will sprout stand see-through in their places **(new)**. A slot's box goes away once the right plant is there, a wrong crop turns red, and a counter shows how many are planted.
+- **Greenhouse timer:** look at a plant once with the Plant Diagnostics Tool, and a box shows when it is ready, with an alert on any island.
 - Sort mutations by profit or setup cost, see how soon a layout pays for itself, and use a shopping list that counts your inventory, sacks and what is planted.
 
 - **DNA sequencing solver:** outlines the two strands to swap next, in the fewest moves.
@@ -278,10 +281,11 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **Boss:** hitbox and a line to it, health bar, kill time and statistics of each fight. Choose whether other players' bosses show.
 - **Before it:** kills left, a warning before it spawns, and your own minibosses.
-- **Voidgloom:** beams, beacons, Yang Glyphs and Nukekubi skulls made clear, with timers, phases in big letters, and shield, Soulcry and weapon reminders.
+- **Voidgloom:** beams, beacons, Yang Glyphs and Nukekubi skulls made clear, with timers, phases in big letters, and shield, Soulcry and weapon reminders. Other players' beacons, skulls and lasers can be left out, and a timer shows when Soulcry ends **(new)**.
 - **Blaze:** which dagger the Hellion Shield needs, fire pits and fire pillars.
 - **Vampire:** Mania timer, Twinclaws warning and Steak Stake reminder.
-- **Sven and Tarantula:** the possessed chief of the Packmaster, Egg Sacs with hits left, hatchlings, when the boss is invincible, and an alert to kill the hatchlings.
+- **Sven Packmaster V:** which Alpha Chief the boss is in, told by what that Chief does, with a line to the one to hit and big words for when to hit, when to wait and when to use the Pooch Sword.
+- **Tarantula:** Egg Sacs with hits left, hatchlings, when the boss is invincible, and an alert to kill the hatchlings.
 - **Revenant:** Atoned Horror TNT timers.
 - **Cocoons:** a warning and the time left.
 - XP to the next level, the RNG Meter, and the sounds of angry mobs muted.
@@ -292,6 +296,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Abilities:** cooldowns on the screen and shaded on the items, with an alert when one is ready.
 - **Orbs and flares:** the time left, your own and other players', with a warning when it ends.
 - **Etherwarp:** the block you would land on, green or red.
+- **Dojo (new):** a helper for each of Master Tao's seven tests, and a box with the time left, points, rank, your best and the next belt.
 - Low arrow warning, with a sound.
 - **Bestiary:** families colored by progress, a panel for each island, and kills to the next milestone. Up to three pinned mobs stay on the screen with kills per hour and the time left, and a click takes one off. Mobs not maxed are highlighted in sight. Your kills can be filled in without opening the menus **(new)**.
 
@@ -360,7 +365,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 ![Tab list](screenshots/37b.jpg)
 
-- **Tab list** in columns with bars and short numbers, and each player's head before their name.
+- **Tab list** in columns with bars and short numbers, and each player's head before their name. A line in chat tells when a widget that a feature needs is off **(new)**.
 
 ![Bars](screenshots/37c.jpg)
 
