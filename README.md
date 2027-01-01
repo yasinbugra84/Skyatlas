@@ -68,7 +68,6 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 - **Estimated value** of an upgraded item, counted with its enchants, stars, books, gemstones and reforge.
 - **Craft cost** and profit, with unit prices, down to the raw materials.
 - **Worth of a container:** a chest, a backpack, your inventory or both sides of a trade.
-- Crafted Minions on screens of their own, with the cost of each tier.
 - Coins per bit in the Bits Shop, with all items sold for bits listed beside every page.
 
 ## Bazaar
