@@ -1,16 +1,18 @@
-# SkyAtlas
+# HyAtlas
 
-![SkyAtlas](screenshots/01.png)
+![HyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.10-Alpha-quickfix2 for Minecraft 26.3](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha-quickfix2/skyatlas-v0.10-Alpha-quickfix2%2Bmc26.3.jar)** · **[Download SkyAtlas v0.10-Alpha-quickfix2 for Minecraft 26.4](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha-quickfix2/skyatlas-v0.10-Alpha-quickfix2%2Bmc26.4.jar)** (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download HyAtlas v0.11-Alpha for Minecraft 26.3](https://github.com/yasinbugra84/HyAtlas/releases/download/v0.11-Alpha/hyatlas-v0.11-Alpha%2Bmc26.3.jar)** · **[Download HyAtlas v0.11-Alpha for Minecraft 26.4](https://github.com/yasinbugra84/HyAtlas/releases/download/v0.11-Alpha/hyatlas-v0.11-Alpha%2Bmc26.4.jar)** (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
+
+**HyAtlas was called SkyAtlas until v0.10.** If you come from it, delete the old `skyatlas-…jar` from your `mods` folder; your settings are taken over at the first start.
 
 **An all-in-one helper for Hypixel SkyBlock.** Prices, items, profit and progress are shown in the game, where you need them. Every feature can be turned on or off, and everything on the screen can be moved and resized.
 
 - **You play, not the mod.** Every action comes from your own key press or click, and one press is one click.
 - **No ESP.** Mobs are outlined only while they are in sight, never through walls. Fixed places, such as waypoints, dungeon doors and secrets, and last seen spots, can also show through walls.
-- **Start here:** `/sa` opens the settings, `/sa gui` moves what is on the screen. The keys are in Minecraft's Controls under "SkyAtlas keys".
+- **Start here:** `/ha` opens the settings, `/ha gui` moves what is on the screen. The keys are in Minecraft's Controls under "HyAtlas keys".
 
 Features marked **(new)** are still being tested in the game. They are in the *Experimental* section of the settings.
 
@@ -25,25 +27,25 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 - Over 500 switches on one screen, sorted into sections. The search finds a setting by its name, its description or its choices, and forgives typing mistakes.
 - "Modified" shows what you changed. One button resets a setting, a section or all of them.
 - Every highlight, waypoint and warning has its own switch and, where it is drawn, its own color.
-- **Screen editor** (`/sa gui`): drag, resize and snap every box to an edge, keep a layout for each island, and hide all but the boxes you choose with one key.
+- **Screen editor** (`/ha gui`): drag, resize and snap every box to an edge, keep a layout for each island, and hide all but the boxes you choose with one key.
 
 ![Themes](screenshots/03.jpg)
 
 - **Themes** for menus, tooltips and the screen: five dragon frames (the Black Dragon's is the newest), a classic one and one without a frame, or your own colors and opacity. Dragon frames can move, with flames, sparks and light.
-- **Theme screen** (`/sa theme`): it opens over the game and shows each theme as you pick it. Save, name, copy and paste your own.
-- Share a theme with `/sa theme export` and `/sa theme import`.
-- **A setup with a live preview** the first time you play, and any time with `/sa setup`: how much is on, what you play and which parts of it, your theme, the place and size of your boxes, items and menus, the chat and alerts, and your keys. Every click is seen at once beside it.
-- **Share all your settings** as one text, with the places of the boxes and your highlights: "Copy all my settings" on the first settings page, or `/sa settings copy` and `/sa settings paste`. `/sa settings undo` brings yours back.
-- A chat line tells you when a newer SkyAtlas is out for your Minecraft, with a click to its page. Nothing is downloaded by itself.
+- **Theme screen** (`/ha theme`): it opens over the game and shows each theme as you pick it. Save, name, copy and paste your own.
+- Share a theme with `/ha theme export` and `/ha theme import`.
+- **A setup with a live preview** the first time you play, and any time with `/ha setup`: how much is on, what you play and which parts of it, your theme, the place and size of your boxes, items and menus, the chat and alerts, and your keys. Every click is seen at once beside it.
+- **Share all your settings** as one text, with the places of the boxes and your highlights: "Copy all my settings" on the first settings page, or `/ha settings copy` and `/ha settings paste`. `/ha settings undo` brings yours back.
+- A chat line tells you when a newer HyAtlas is out for your Minecraft, with a click to its page. Nothing is downloaded by itself.
 - The question goes to GitHub, says nothing about you, and can be turned off.
-- Newer lists of mobs, places and the like are read from SkyAtlas's server without a new version. Nothing about you is sent, and it can be turned off.
+- Newer lists of mobs, places and the like are read from HyAtlas's server without a new version. Nothing about you is sent, and it can be turned off.
 
 ## Item tooltip
 
 ![Tooltip](screenshots/04.jpg)
 
 - Stats, gemstones, enchants, abilities and prices in sections, with the item's picture and price at the top. Stats stand in rows, each bonus in a box of its own color.
-- Each section shows always, only with a key (**Shift**, **Alt** or **Control**), or never. `/sa layout` changes their order.
+- Each section shows always, only with a key (**Shift**, **Alt** or **Control**), or never. `/ha layout` changes their order.
 - **Enchants** as tags, colored by level: normal, one below the maximum, maximum and ultimate. The best ones can have a chroma color.
 - **A small picture for every enchant**, which shows what it does: a skull for Smite, two presents for Karma, each crop for its Turbo.
 - **Missing enchants** and those below their maximum, with book prices.
@@ -59,7 +61,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Slots](screenshots/05.jpg)
 
-- Rarity colors behind items in menus, sacks and on the hotbar.
+- Rarity colors behind items in menus, sacks and on the hotbar, as a fill, a border, a gradient or a circle.
 - **Labels:** pet level, enchant and its level on books, minion tier, attribute level, HOTM and HOTF perk levels, skill and collection levels, and overflow skill levels.
 - **Enchanted books:** a cover in the color of what the enchant goes on, with its picture, a short name and a gold frame at the top level. They work with any resource pack.
 - **Marks:** Tier Boost, Exp Share, Pet Candy in the Auction House, and drill fuel as a bar.
@@ -118,7 +120,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Everything you own](screenshots/11.jpg)
 
-- **Everything you own on one screen** (`/sa items`): sacks, runes, essence, ender chest, backpacks, inventory, pets, shards, accessory bag, museum and island chests. Search it, sort it, see values and where each item is.
+- **Everything you own on one screen** (`/ha items`): sacks, runes, essence, ender chest, backpacks, inventory, pets, shards, accessory bag, museum and island chests. Search it, sort it, see values and where each item is.
 
 ![Ender chest and backpacks](screenshots/12.jpg)
 
@@ -228,7 +230,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 ## Mining
 
 - **Crystal Hollows map** with the places found, also from coordinates in chat, their waypoints, and treasure chests marked with a line to them.
-- **Share Crystal Hollows places** (Experimental, off by default): places other SkyAtlas players in your lobby found show on your map, and yours on theirs. While on, SkyAtlas's server is told your Minecraft account, the lobby's code and the places' coordinates; the others do not see who found a place.
+- **Share Crystal Hollows places** (Experimental, off by default): places other HyAtlas players in your lobby found show on your map, and yours on theirs. While on, HyAtlas's server is told your Minecraft account, the lobby's code and the places' coordinates; the others do not see who found a place.
 - **Solvers:** Metal Detector, Wishing Compass, Fossil Excavator, Puzzler and Fetchur.
 - **Commissions:** progress on the scoreboard, colors in the menu, an alert when one is done, and waypoints to Emissaries and places.
 - **Glacite Mineshafts:** the shaft's kind, corpse places, the profit of each corpse, a shaft counter and a cold warning.
@@ -279,7 +281,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Timers:** Litterbug, Doomspiral throws and Shyworm rests.
 - **Marked places:** campfires, beehives, Rockmite mounds with their hits, Scrappy's food, and Snoozle and Troodon walls.
 - **Alerts:** a Sparkling critter, a Macaw, an empty Birdfeeder, the cold and a new Starlyn Contest. The Sparkling and Macaw alerts have melodies of their own; text, color, size and volume are yours to set.
-- **Sparkling critters:** a gold highlight, a line for the party, and a collection of those you caught (`/sa sparkling`).
+- **Sparkling critters:** a gold highlight, a line for the party, and a collection of those you caught (`/ha sparkling`).
 - **Worth catching:** the price over each critter in sight, on Moonglade Marsh and Torrhus Canyon too, a glow color of its own for the best one if you want it, and a box with the best of the biome.
 - **Critter times:** your best, last and median time for each critter.
 - **Party:** who is in which biome and what they finished, shared through party chat. Off at first.
@@ -363,7 +365,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Waypoints** of your own for each island, as crystals, boxes or beams, with names and distances.
 - **Routes** with a line to the next point, a counter, lap times, and recording while you walk.
 - Import from Skyblocker, Skytils and ColeWeight codes. Coordinates in chat become waypoints with a click.
-- Fairy Souls you have not found, and the walk to any NPC with `/sanav <NPC>`.
+- Fairy Souls you have not found, and the walk to any NPC with `/hanav <NPC>`.
 - **Highlights:** mobs and blocks by type, name or a key, with outline, fill, hitbox, color, strength and distance. `/highlight` shows them as tiles with a live preview, and changes one, a group or a whole page at once. Variants such as Corrupted and Runic can have colors of their own. Party members too, with their names.
 - In `/highlight` every mob is shown as itself with its highlight on it, and each highlight has its own intensity.
 
@@ -373,7 +375,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **Scoreboard** as a clean panel with icons, progress bars, short numbers and what your purse just changed by.
 - **Added lines:** commissions, Forge, Sky Mall, Fetchur and Puzzler, God Potion, Booster Cookie, Century Cakes, mayor and minister, bits still to get, Garden level and crop milestone.
-- **Your Greenhouse** on every island: one line with the time until the last of your plants is done, and an alert when it is.
+- **Your Greenhouse** on every island: one line with the time until the next growth stage, and an alert when the last of your plants is done.
 - **Events:** the next ones with their times, each with a switch of its own, and Jacob's contest with its crops, your pace and the medal you would get.
 - **Your party:** each member's head, the leader's crown, and who is in your lobby. Needs the Hypixel Mod API mod.
 - Your computer's clock, if you like.
@@ -398,7 +400,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - Repeated messages are merged, and spam such as sack, stash and catch lines can be hidden or shortened. In the Critter Safari each kind of line has its own switch: mounds, walls, Chuckwalla, Shyworm and more.
 - Copy a message with a right click, with or without its colors.
 - Command shortcuts of your own, ready ones for menus and warps, and **Tab** for the names of friends and players you messaged.
-- **Reminders** of your own (`/sa remind`), for Kat with a button to call them, and for your stash.
+- **Reminders** of your own (`/ha remind`), for Kat with a button to call them, and for your stash.
 - Chat size, width and height.
 - Smooth scrolling, with a bar you can drag.
 - The lines of dashes round Hypixel's messages can be hidden, with a switch for each kind of message.
@@ -414,7 +416,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 ## Profile viewer
 
 - **`/pv`** or **`/pv <name>`** opens a player's SkyBlock profile in the game: net worth and what it is made of, skills, slayers, dungeons, inventories and bags, pets, accessories and those missing, museum, collections, mining, foraging with the Heart of the Forest, bestiary, Crimson Isle and the Rift. Click a skill for what belongs to it; hover a line for its details.
-- You need no API key. The data comes from [SkyCrypt](https://sky.shiiyu.moe) through SkyAtlas's own server, and a click on "Data from SkyCrypt" opens the player's page there, which also brings a newer copy when the one shown is old.
+- You need no API key. The data comes from [SkyCrypt](https://sky.shiiyu.moe) through HyAtlas's own server, and a click on "Data from SkyCrypt" opens the player's page there, which also brings a newer copy when the one shown is old.
 - If you allow it, your own museum, accessories, bestiary, ender chest, backpacks, pets, equipment and loadouts are filled in the same way when you join, once an hour at most. What the game's own menus show always comes first. Off at first.
 
 ## Cosmetics and visuals
@@ -435,28 +437,28 @@ Only you see these.
 
 | Command | What it does |
 | --- | --- |
-| `/sa` | Settings |
-| `/sa gui` | Move and resize what is on the screen |
-| `/sa layout` | Order of the tooltip's sections |
-| `/sa items` | Everything you own |
-| `/sa recipe` | Recipe browser |
-| `/sa waypoints`, `/sa route` | Waypoints and routes |
-| `/sa museum`, `/sa accessories` | Cheapest museum XP and Accessory Power |
+| `/ha` | Settings |
+| `/ha gui` | Move and resize what is on the screen |
+| `/ha layout` | Order of the tooltip's sections |
+| `/ha items` | Everything you own |
+| `/ha recipe` | Recipe browser |
+| `/ha waypoints`, `/ha route` | Waypoints and routes |
+| `/ha museum`, `/ha accessories` | Cheapest museum XP and Accessory Power |
 | `/pv`, `/pv <name>` | Profile viewer |
-| `/sa theme` | Themes |
+| `/ha theme` | Themes |
 | `/safarimenu` | Safari history, trips, critter times and Sparkling critters |
-| `/sa sparkling` | Your Sparkling critters |
+| `/ha sparkling` | Your Sparkling critters |
 | `/thememenu`, `/hudmenu`, `/tooltipmenu`, `/highlightmenu`, `/waypointmenu`, `/warpmenu`, `/itemsmenu`, `/recipemenu`, `/buttonmenu`, `/remindmenu` | Each opens its menu |
 | `/flipsmenu` | Bazaar and NPC flips |
 | `/sales` | What you sold, by item and by day |
 | `/handmenu`, `/helditemmenu`, `/armormenu` | How your hand, held items and armor look |
 | `/ca`, `/cp`, `/cg` | All, party or guild chat |
-| `/sa remind` | Reminders |
-| `/sa glow`, `/highlight <mob>` | Highlights |
-| `/sa theme export`, `/sa theme import` | Share a theme |
-| `/sa setup` | The setup, with a live preview |
-| `/sa settings copy`, `/sa settings paste`, `/sa settings undo` | Share all your settings, or go back |
-| `/sanav <NPC>` | The way to an NPC |
+| `/ha remind` | Reminders |
+| `/ha glow`, `/highlight <mob>` | Highlights |
+| `/ha theme export`, `/ha theme import` | Share a theme |
+| `/ha setup` | The setup, with a live preview |
+| `/ha settings copy`, `/ha settings paste`, `/ha settings undo` | Share all your settings, or go back |
+| `/hanav <NPC>` | The way to an NPC |
 
 ## Requirements
 
@@ -477,4 +479,4 @@ Only you see these.
 
 Report bugs and share ideas in the [issues](../../issues), with what you were doing and your `latest.log`.
 
-SkyAtlas is not affiliated with or endorsed by Hypixel, Mojang or SkyCrypt.
+HyAtlas is not affiliated with or endorsed by Hypixel, Mojang or SkyCrypt.

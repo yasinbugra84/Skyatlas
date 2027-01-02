@@ -1,0 +1,48 @@
+name: Release
+on:
+  push:
+    tags: ["v0.11-Alpha"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Publish the jars
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GH_REPO.git" repo
+          cd repo
+          echo "b4ef85c1903af80b3661a73a42d8ca188175bcd0af49e1152e6e196c363c90d4  download/hyatlas-v0.11-Alpha+mc26.3.jar" | sha256sum -c -
+          echo "ec156610e83ac435b1622161b01ac71dbced7b10e3659308d643a435b03fe5b8  download/hyatlas-v0.11-Alpha+mc26.4.jar" | sha256sum -c -
+          cat > ../notes.md <<'NOTES'
+          **SkyAtlas is now HyAtlas.** Another Hypixel SkyBlock mod already had the old name.
+
+          - **Delete the old `skyatlas-…jar` from your mods folder** before you start the game with this one, or both run at once.
+          - Your settings and records are taken over at the first start.
+          - The commands are `/ha` and `/hanav` now. `/sa` and `/sanav` still work.
+
+          Pick the jar for your Minecraft: `+mc26.3` or `+mc26.4`. The rest are small changes since v0.10-Alpha-quickfix2.
+
+          ## New
+
+          - **Rarity colors in slots:** a circle as a fourth look, beside fill, border and gradient (Rarity colors, Slot style).
+
+          ## Changed
+
+          - **Scoreboard, Growth stage:** the time until your Greenhouse grows its next stage, instead of until the last plant is done. It also learns how long a stage takes from a second look at the same plant; with crops that need no water it took four hours.
+          - **Warp map:** the Hub is in the middle now and a little larger, with the other islands round it by what one does there: foraging on the left, mining on the right, farming at the bottom right. Every warp is where it was on its island.
+          - **Superpairs:** click a card whose pair you have seen, and both light up with the same background, stronger than the rest. The pair's background was gone just then. A pair keeps its color until you find it.
+
+          ## Fixed
+
+          - **Panels beside menus:** the Hunting Box list (three to a line) and other panels with a fixed place no longer lie over the menu and its buttons.
+          - **Safari:** "Forest Done!" (and its "No Macaw") waits until all the food in the Birdfeeder is eaten and the last bird is caught. With several foods in it, it came after the first bird.
+          - **Safari:** a critter caught from afar was sometimes put down to another of its kind nearer to you, which was then counted twice if it escaped a capsule (seen with the Hideonfloor).
+
+          Needs Fabric Loader 0.20.1 or newer, Fabric API and Java 25. Found a bug? Report it at https://github.com/yasinbugra84/HyAtlas/issues with what you were doing and your `latest.log`.
+          NOTES
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "HyAtlas v0.11-Alpha" --notes-file ../notes.md "download/hyatlas-v0.11-Alpha+mc26.3.jar" "download/hyatlas-v0.11-Alpha+mc26.4.jar"

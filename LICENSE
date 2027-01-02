@@ -1,37 +1,37 @@
-SkyAtlas
+HyAtlas
 Copyright (c) 2026 yasin. All rights reserved.
 
-You may download SkyAtlas from its official Modrinth page or its official
-GitHub repository (https://github.com/yasinbugra84/SkyAtlas) and use it for
-your own play.
+You may download HyAtlas from its official Modrinth or CurseForge page or its
+official GitHub repository (https://github.com/yasinbugra84/HyAtlas) and use
+it for your own play.
 
 Without written permission from the author you may not:
-- copy, re-upload or redistribute SkyAtlas or any part of it, on any site,
+- copy, re-upload or redistribute HyAtlas or any part of it, on any site,
   in a modpack hosted elsewhere, or in any other form;
 - decompile, change or reuse its code, pictures or other files in other
   projects;
-- sell SkyAtlas or anything made from it.
+- sell HyAtlas or anything made from it.
 
 Modpacks that only link to one of these official pages (so the mod is
 downloaded from there) are allowed.
 
 The dungeon rooms' names and the lantern pairs of Creeper Beams come from
 Odin, Copyright (c) 2025 odtheking, under the BSD 3-Clause License:
-assets/skyatlas/licenses/odin.txt in the mod's file.
+assets/hyatlas/licenses/odin.txt in the mod's file.
 
-Tables of mobs, places and costs (in assets/skyatlas/data) are made from the
+Tables of mobs, places and costs (in assets/hyatlas/data) are made from the
 Hypixel SkyBlock Wiki, https://hypixelskyblock.minecraft.wiki, and stay under
 its Creative Commons licence (CC BY-NC-SA); the terms above do not limit them.
 
 The item list and recipes come from the NotEnoughUpdates repository, and the
 shard fusion recipes from SkyShards, both under the MIT License:
-assets/skyatlas/licenses/neu-repo.txt and skyshards.txt in the mod's file.
+assets/hyatlas/licenses/neu-repo.txt and skyshards.txt in the mod's file.
 
 Player profiles in the profile viewer: data from SkyCrypt, https://sky.shiiyu.moe.
 
 Price history and sales are provided by SkyCofl, https://sky.coflnet.com/data.
 
-SkyAtlas is provided "as is", without any warranty. The author is not
+HyAtlas is provided "as is", without any warranty. The author is not
 responsible for any loss, damage or account action that comes from using
-it. SkyAtlas is not affiliated with or endorsed by Hypixel, Mojang
+it. HyAtlas is not affiliated with or endorsed by Hypixel, Mojang
 or SkyCrypt.
