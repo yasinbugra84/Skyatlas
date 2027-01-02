@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.1-Alpha for Minecraft 26.3](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha/skyatlas-v0.1-Alpha%2Bmc26.3.jar)** · **[Download SkyAtlas v0.1-Alpha for Minecraft 26.4](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha/skyatlas-v0.1-Alpha%2Bmc26.4.jar)** (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.10-Alpha-quickfix1 for Minecraft 26.3](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha-quickfix1/skyatlas-v0.10-Alpha-quickfix1%2Bmc26.3.jar)** · **[Download SkyAtlas v0.10-Alpha-quickfix1 for Minecraft 26.4](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha-quickfix1/skyatlas-v0.10-Alpha-quickfix1%2Bmc26.4.jar)** (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -148,7 +148,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 ![Recipes](screenshots/14.jpg)
 
-- **Recipe browser** for every item: recipes, uses and drops in one place, with **R** and **U** on any item. Drops show their chance and one in how many, and all an item drops from is in one list. It opens from the green recipe book too.
+- **Recipe browser** for every item: recipes, uses and drops in one place, with **R** and **U** on any item. Drops show their chance and one in how many, and all an item drops from is in one list. Tooltips name the collection or level a recipe needs. It opens from the green recipe book too.
 - **Item list** beside menus, with categories, search and bookmarks. A double click on the search box highlights the matches in the open menu.
 - **Craft helper:** the whole tree of an item, what you own and what is missing. Pin it to the screen. Every missing ingredient says where it is, with a button to your sacks, your storage, the Bazaar or the Auction House.
 - After a Supercraft, a chat button takes the item from your sacks.
@@ -212,7 +212,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 ![Fusion](screenshots/20.jpg)
 
 - **Fusion Machine panel:** the most profitable fusions, by profit, profit per shard or price. List only profitable ones, or only those of shards you have.
-- **Step by step:** the cheapest way to a shard, with what to buy and the cost against buying it.
+- **Step by step:** the cheapest way to a shard drawn as a tree, with what to buy, what you have and the cost against buying it.
 - **Owned and Missing:** one button lists only what your own shards can make, the other the shards your attributes still need, each with its cheapest way.
 - **Repeat key:** one press repeats the previous fusion, the next confirms it.
 
@@ -222,7 +222,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 ![Hunting Box](screenshots/21b.jpg)
 
-- **Hunting Box:** all pages in one list, with the worth of each shard. Those above their median are framed, those to sell are tagged.
+- **Hunting Box:** all pages in one list, with the worth of each shard. Those above their median are framed, from the worth or the number of shards you choose, and those to sell are tagged.
 - Shard tooltips tell whether to keep or sell, and whether the price is good.
 
 ## Mining
@@ -237,7 +237,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Marked in sight:** Raffle Tickets, glowing mushrooms and Ender Nodes.
 - Perk levels in the Heart of the Mountain and Heart of the Forest, and treasure chest messages in one line.
 - **Perks:** what the next ten levels cost together, and what all levels up to the highest one cost.
-- **Breaking bar (new):** a bar on the block you are mining fills as it breaks, with the seconds left.
+- **Breaking bar (new):** a bar on the block you are mining fills as it breaks, with the seconds left. Or the block itself fills from below.
 
 ## Foraging
 
@@ -305,7 +305,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Abilities:** cooldowns on the screen and shaded on the items, with an alert when one is ready.
 - **Orbs and flares:** the time left, your own and other players', with a warning when it ends.
 - **Etherwarp:** the block you would land on, green or red.
-- **Arachne:** the Callings on her altar, when she comes, your damage and place in the last fight, and what she dropped.
+- **Arachne:** the Callings and when she comes, over her altar. Your damage, your place in the last fight and what she dropped are in a box you can switch on.
 - **Dojo (new):** a helper for each of Master Tao's seven tests, and a box with the time left, points, rank, your best and the next belt.
 - Low arrow warning, with a sound.
 - **Bestiary:** families colored by progress, a panel for each island, and kills to the next milestone. Up to three pinned mobs stay on the screen with kills per hour and the time left, and a click takes one off. Mobs not maxed are highlighted in sight. Your kills can be filled in without opening the menus **(new)**.
@@ -373,7 +373,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **Scoreboard** as a clean panel with icons, progress bars, short numbers and what your purse just changed by.
 - **Added lines:** commissions, Forge, Sky Mall, Fetchur and Puzzler, God Potion, Booster Cookie, Century Cakes, mayor and minister, bits still to get, Garden level and crop milestone.
-- **Your Greenhouse** on every island: when it grows a stage, and each plant's stage and time until it is ready.
+- **Your Greenhouse** on every island: one line with the time until the last of your plants is done, and an alert when it is.
 - **Events:** the next ones with their times, each with a switch of its own, and Jacob's contest with its crops, your pace and the medal you would get.
 - **Your party:** each member's head, the leader's crown, and who is in your lobby. Needs the Hypixel Mod API mod.
 - Your computer's clock, if you like.
@@ -421,7 +421,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 Only you see these.
 
-- **Held items:** rarity auras, sword trails, dragon fire, a recombobulated shimmer, Soulcry flames and ultimate enchant effects.
+- **Held items:** rarity auras, sword trails, dragon fire, a recombobulated shimmer, Soulcry flames, ultimate enchant effects, and an outline round an enchanted item in your hand.
 - **Armor:** auras in the color of its dye, and ultimate enchant effects.
 - **Rare drops:** the item's animation, a title and a sound.
 - **Hand:** size, place, swing speed, and no reset when the item updates.

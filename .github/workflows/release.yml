@@ -1,0 +1,55 @@
+name: Release
+on:
+  push:
+    tags: ["v0.10-Alpha-quickfix1"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Publish the jars
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$GH_REPO.git" repo
+          cd repo
+          echo "372318648a4a25d6be06e9da412ad9ba7172221dc229eb03f015d88ae2747e56  download/skyatlas-v0.10-Alpha-quickfix1+mc26.3.jar" | sha256sum -c -
+          echo "cf31caf2266ff2654f8a61bae8514f6f4f804aefbcdafbf5fda37d582d5cdee5  download/skyatlas-v0.10-Alpha-quickfix1+mc26.4.jar" | sha256sum -c -
+          cat > ../notes.md <<'NOTES'
+          **Fixes and polish on top of v0.10-Alpha (its jars are named v0.1-Alpha).**
+
+          Pick the jar for your Minecraft: `+mc26.3` or `+mc26.4`.
+
+          ## New
+
+          - **Growth stage alert:** "Growth stage ready" on any island once the last plant is done. It can be switched off on its own.
+          - **Enchantment outline (Cosmetics, Held item effects):** an outline round the enchanted item in your hand, in the glint's purple, the rarity's color or the theme's. Minecraft's glint can be hidden with it. Off by default.
+
+          ## Fixed
+
+          - **Missing enchants:** holding Shift keeps the item's own text in the tooltip, with the missing enchants under it. It was gone while the key was held.
+          - **Collection HUD:** it shows up as soon as you gather something, also for a collection you have not opened in the Collections menu yet. It was missing without a word there.
+          - **Mining trackers while fishing:** fish, Chum and what sea creatures drop no longer count as mined in the Dwarven Mines, the Crystal Hollows and the other mining places, and the mining box stays away while you fish instead of opening over the fishing one. Fish already in a mining total are taken out of it.
+          - **Recipes:** the Copper Golem and Golem pets cost a whole Reassembled Golemheart, not one of its chambers. About forty other shop prices and fourteen of Kat's upgrades are right as well (Rock, Squid, Zombie, Frog and more), and a few offers that were missing are there: Kat's Megalodon upgrades, the Pufferfish Mask, and all of Anita's ways to Jacob's Tickets.
+
+          ## Changed
+
+          - **Collection HUD:** the level is read from the tab list's Collection widget. With the widget off, opening the Collections menu once does the same. Collection/h has a line of its own.
+          - **Breaking bar:** it fills evenly instead of stopping and jumping at each crack, and its seconds no longer freeze. It follows a Mining Speed Boost within a few cracks, begins anew when you change tools, and reckons with your ping. Without the tab list's Stats widget, one mined block is enough to know the time for the others.
+          - **Breaking bar look:** choose between the bar and a filling block, where the side you look at fills from below.
+          - **Arachne counter:** the Callings, the seconds until she comes and how long she has been there now stand over the place she comes at, not on the HUD. Your damage and her drops are in a box of their own, off by default (Arachne results box).
+          - **Recipe browser and item list:** an item's tooltip says what unlocks its recipe: the collection and its tier ("Recipe requires: Cobblestone VII collection"), or the slayer level, Heart of the Mountain tier and the like.
+          - **Scoreboard, Greenhouse:** one line, "Growth stage", with the time until the last of your plants is done.
+          - **Hunting Box panel:** the frame's limits (from how many coins, or from how many shards) and its color can be set on the panel itself, under ▾. Click a limit, type a number (250k, 1.5m) and press Enter.
+          - **Fusion, Hunting Box and Attribute Menu panels:** a tight list. Every shard has one line with a thin bar under its name, so about half as many again fit on the screen. The bar is the profit against the best of the list, what the shards are worth, how many are kept, or how far the attribute is.
+          - **Fusion panel, step by step:** the steps are drawn as a tree: the shard you want on top, under each fusion the two shards it takes, down to those you have or buy. The numbers are the order to do them in.
+          - **Panel frame:** in the dragon themes these three panels have a plain line with a claw and a gem at each corner, and more room round the text.
+
+          For everything new in v0.10, see the notes of [v0.10-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/tag/v0.10-Alpha).
+
+          Needs Fabric Loader 0.20.1 or newer, Fabric API and Java 25. Found a bug? Report it at https://github.com/yasinbugra84/SkyAtlas/issues with what you were doing and your `latest.log`.
+          NOTES
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease --title "SkyAtlas v0.10-Alpha-quickfix1" --notes-file ../notes.md "download/skyatlas-v0.10-Alpha-quickfix1+mc26.3.jar" "download/skyatlas-v0.10-Alpha-quickfix1+mc26.4.jar"
