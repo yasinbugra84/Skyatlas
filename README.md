@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.06-Alpha](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.06-Alpha/skyatlas-v0.06-Alpha%2Bmc26.3.jar)** for Minecraft 26.3 (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.1-Alpha for Minecraft 26.3](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha/skyatlas-v0.1-Alpha%2Bmc26.3.jar)** · **[Download SkyAtlas v0.1-Alpha for Minecraft 26.4](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha/skyatlas-v0.1-Alpha%2Bmc26.4.jar)** (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -35,7 +35,8 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 - **A setup with a live preview** the first time you play, and any time with `/sa setup`: how much is on, what you play and which parts of it, your theme, the place and size of your boxes, items and menus, the chat and alerts, and your keys. Every click is seen at once beside it.
 - **Share all your settings** as one text, with the places of the boxes and your highlights: "Copy all my settings" on the first settings page, or `/sa settings copy` and `/sa settings paste`. `/sa settings undo` brings yours back.
 - A chat line tells you when a newer SkyAtlas is out for your Minecraft, with a click to its page. Nothing is downloaded by itself.
-- A chat line tells you when a newer version is out. It asks GitHub for the list of versions, sends nothing about you, and can be turned off.
+- The question goes to GitHub, says nothing about you, and can be turned off.
+- Newer lists of mobs, places and the like are read from SkyAtlas's server without a new version. Nothing about you is sent, and it can be turned off.
 
 ## Item tooltip
 
@@ -44,10 +45,12 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 - Stats, gemstones, enchants, abilities and prices in sections, with the item's picture and price at the top. Stats stand in rows, each bonus in a box of its own color.
 - Each section shows always, only with a key (**Shift**, **Alt** or **Control**), or never. `/sa layout` changes their order.
 - **Enchants** as tags, colored by level: normal, one below the maximum, maximum and ultimate. The best ones can have a chroma color.
+- **A small picture for every enchant**, which shows what it does: a skull for Smite, two presents for Karma, each crop for its Turbo.
 - **Missing enchants** and those below their maximum, with book prices.
 - **Upgrades:** stars and master stars with the cost of the missing ones, recombobulator, books, gemstone slots, drill and rod parts.
 - **Pets:** stats now and at the maximum level, total XP, held item, candy and Pet Score.
 - **Museum:** whether the item is donated, and the XP it gives.
+- **Aging items:** how long a Bottle of Jyrre, Dark Cacao Truffle or Moby-Duck must still be carried, and which New Year Cakes your bag lacks.
 - **Quality** of a dungeon drop, out of 50 **(new)**, and the day the item was created.
 - Two styles: **Modern** with boxes and pictures, or **Classic** as plain text, no wider than the game's own lines.
 - Stat icons and colors of your own, a rarity-colored background and frame, and long tooltips that scroll.
@@ -58,6 +61,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 - Rarity colors behind items in menus, sacks and on the hotbar.
 - **Labels:** pet level, enchant and its level on books, minion tier, attribute level, HOTM and HOTF perk levels, skill and collection levels, and overflow skill levels.
+- **Enchanted books:** a cover in the color of what the enchant goes on, with its picture, a short name and a gold frame at the top level. They work with any resource pack.
 - **Marks:** Tier Boost, Exp Share, Pet Candy in the Auction House, and drill fuel as a bar.
 - Your arrows on the SkyBlock Menu while you hold a bow, shortened from 1,000 on.
 - Museum colors in the salvage menu, and your essence on each slot of the Essence Guide.
@@ -87,6 +91,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 - **Flips:** a sortable table of Bazaar flips, craft flips, and flips between the Bazaar and NPC shops, with limits for margin and daily sales. Your Bazaar Flipper tax is counted.
 - **Craft flips** can include auction items and count ingredients as crafted too.
+- **Kat flips:** level 1 pets worth upgrading at Kat, with the cost, the time, and the profit in all and for a day.
 
 ## Auction House
 
@@ -122,7 +127,7 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 ![Sacks](screenshots/12b.jpg)
 
 - **Sacks:** the most valuable items beside them. Left-click shows where an item is, right-click takes it out.
-- **Tab after `/gfs` (new):** completes the items in your sacks, then how many.
+- **Tab after `/gfs`:** completes the items in your sacks, then how many.
 
 ## Inventory
 
@@ -130,8 +135,8 @@ Features marked **(new)** are still being tested in the game. They are in the *E
 
 - Your equipment beside the player, and command buttons of your own around the inventory or every menu, in rows above and below and columns at both sides.
 - **Protection:** favorite items that cannot be dropped, sold, traded or salvaged, and locked slots. The drop key still works for class abilities in dungeons.
-- **Highlighted items (new):** the items on your list always glow in your inventory, chests, ender chest and backpacks, each in its own color. Press **Y** over an item to add it or take it off.
-- **Stats Tuning (new):** how many points each stat has, on the stat itself.
+- **Highlighted items:** the items on your list always glow in your inventory, chests, ender chest and backpacks, each in its own color. Press **Y** over an item to add it or take it off.
+- **Stats Tuning:** how many points each stat has, on the stat itself.
 - **Restock list:** how many of an item you want on you. One click takes what is missing out of your sacks.
 - **Linked slots:** tie a hotbar slot to an inventory slot, then Shift + click swaps the two.
 - **Item log:** what came in and went out, with sacks, essence and fusions.
@@ -172,10 +177,10 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **Plot map** beside the inventory: every plot with its pests, and a click teleports there.
 - **Pest alerts:** the plot in big letters, a sound, borders around infested plots and a key that warps there.
-- **Pest gear (new):** says when to put on your pest loadout and when to go back to your farming one.
+- **Pest gear:** says when to put on your pest loadout and when to go back to your farming one.
 - **Pest hunting:** a beam where the vacuum's trail points, a timer for the next pest, and what each spray draws.
 - **Farming:** yaw and pitch, blocks per second, the right speed for each crop with an alert at the wrong one, and a mouse lock that can follow your farming tool.
-- **Home keys (new):** one key sets your Garden home where you stand, one takes you back to it.
+- **Home keys:** one key sets your Garden home where you stand, one takes you back to it.
 - **Vinyls** show the crop of the pest they call.
 - **Composter:** what is in it, when it runs out, an alert when it is empty, and the cheapest things to fill it with.
 
@@ -195,8 +200,9 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - See the plants and soil it needs, a map of the layout, and how many sprout each cycle.
 - The layout is drawn on the Greenhouse itself: the plant's color on each slot, green for the slots that stay empty, red where the soil is wrong.
 - Growing mutations the mod does not know can be named with a key, once for each look.
-- The plants still to put down and the mutations that will sprout stand see-through in their places **(new)**. A slot's box goes away once the right plant is there, a wrong crop turns red, and a counter shows how many are planted.
+- The plants still to put down and the mutations that will sprout stand see-through in their places. A slot's box goes away once the right plant is there, a wrong crop turns red, and a counter shows how many are planted.
 - **Greenhouse timer:** look at a plant once with the Plant Diagnostics Tool, and a box shows when it is ready, with an alert on any island.
+- **Best harvest tool:** beside the Plant Diagnostics menu, the farming tools by the coins they bring out of that plant, with your own tools' Fortune.
 - Sort mutations by profit or setup cost, see how soon a layout pays for itself, and use a shopping list that counts your inventory, sacks and what is planted.
 
 - **DNA sequencing solver:** outlines the two strands to swap next, in the fewest moves.
@@ -206,7 +212,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 ![Fusion](screenshots/20.jpg)
 
 - **Fusion Machine panel:** the most profitable fusions, by profit, profit per shard or price. List only profitable ones, or only those of shards you have.
-- **Step by step (new):** the cheapest way to a shard, with what to buy and the cost against buying it.
+- **Step by step:** the cheapest way to a shard, with what to buy and the cost against buying it.
+- **Owned and Missing:** one button lists only what your own shards can make, the other the shards your attributes still need, each with its cheapest way.
 - **Repeat key:** one press repeats the previous fusion, the next confirms it.
 
 ![Attribute Menu](screenshots/21.jpg)
@@ -229,6 +236,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Alerts:** low drill fuel, a finished Forge, Golden and Diamond Goblins.
 - **Marked in sight:** Raffle Tickets, glowing mushrooms and Ender Nodes.
 - Perk levels in the Heart of the Mountain and Heart of the Forest, and treasure chest messages in one line.
+- **Perks:** what the next ten levels cost together, and what all levels up to the highest one cost.
+- **Breaking bar (new):** a bar on the block you are mining fills as it breaks, with the seconds left.
 
 ## Foraging
 
@@ -237,6 +246,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Sweep preview:** the logs your next hit takes.
 - Tree progress on the screen, and a timber alert with a sound.
 - The beacon tuning solver, with clicks on matched buttons held back.
+- **Beacon alerts:** when a beacon can be tuned again, and a minute before its bonus ends.
 - Short Tree Gift messages, and the pickup sound can be muted.
 - Floor Drops of Moonglade and Torrhus are marked.
 
@@ -263,7 +273,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **One box** with the caught and missing critters of each biome, three run modes, biome times, objectives and a history of runs with averages and bests. A biome says when it is done.
 - **Critters** in sight in their own colors, how many capsules one has escaped, and a preview of your throw with where it lands.
-- **Floor Drops:** every place, and a guess of what each one is.
+- **Floor Drops:** every place, marked in the shape of the drop's own strings or with a box, and a guess of what each one is.
 - **Hideyho:** a guide with the shortest walk past the hiding places, its last seen place, and a key to accept its game.
 - **Hideonwall, Hideonfloor and Duplico:** their places, and where you saw one last.
 - **Timers:** Litterbug, Doomspiral throws and Shyworm rests.
@@ -280,10 +290,10 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **Boss:** hitbox and a line to it, health bar, kill time and statistics of each fight. Choose whether other players' bosses show.
 - **Before it:** kills left, a warning before it spawns, and your own minibosses.
-- **Voidgloom:** beams, beacons, Yang Glyphs and Nukekubi skulls made clear, with timers, phases in big letters, and shield, Soulcry and weapon reminders. Other players' beacons, skulls and lasers can be left out, and a timer shows when Soulcry ends **(new)**.
+- **Voidgloom:** beams, beacons, Yang Glyphs and Nukekubi skulls made clear, with timers, phases in big letters, and shield, Soulcry and weapon reminders. Other players' beacons, skulls and lasers can be left out, and a timer shows when Soulcry ends.
 - **Blaze:** which dagger the Hellion Shield needs, fire pits and fire pillars.
 - **Vampire:** Mania timer, Twinclaws warning and Steak Stake reminder.
-- **Sven Packmaster V:** which Alpha Chief the boss is in, told by what that Chief does, with a line to the one to hit and big words for when to hit, when to wait and when to use the Pooch Sword.
+- **Sven Packmaster V:** which Alpha Chief the boss is in, told by what that Chief does, with a line to the one to hit and big words for when to hit, when to wait and when to use the Pooch or Shaman Sword. Each of its nine alerts has a switch of its own.
 - **Tarantula:** Egg Sacs with hits left, hatchlings, when the boss is invincible, and an alert to kill the hatchlings.
 - **Revenant:** Atoned Horror TNT timers.
 - **Cocoons:** a warning and the time left.
@@ -295,6 +305,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - **Abilities:** cooldowns on the screen and shaded on the items, with an alert when one is ready.
 - **Orbs and flares:** the time left, your own and other players', with a warning when it ends.
 - **Etherwarp:** the block you would land on, green or red.
+- **Arachne:** the Callings on her altar, when she comes, your damage and place in the last fight, and what she dropped.
 - **Dojo (new):** a helper for each of Master Tao's seven tests, and a box with the time left, points, rank, your best and the next belt.
 - Low arrow warning, with a sound.
 - **Bestiary:** families colored by progress, a panel for each island, and kills to the next milestone. Up to three pinned mobs stay on the screen with kills per hour and the time left, and a click takes one off. Mobs not maxed are highlighted in sight. Your kills can be filled in without opening the menus **(new)**.
@@ -326,8 +337,12 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 ## Events
 
+- **Daily jobs (new):** beside the SkyBlock Menu, what is left to do today: Fetchur, the Puzzler, commissions, Kuudra, Crimson Isle minibosses, Faction Quests, bonus dungeon runs, Starlyn Contests, pets ready at Kat and more. Click one for the way to it. Each can be turned off.
+- **Bingo (new):** this month's card on your screen with a tick on what is done, the nearest line in gold, and the goals left with their progress. Your place in each community goal stands on the card.
 - **Chocolate Factory:** the best upgrade, production, what was made while you were away, each rabbit's level on it, and alerts for the barn, the Time Tower, stray rabbits and the Rabbit Hitman.
+- **Chocolate Factory, more (new):** what to buy next with when you can and when it has paid for itself, and which Chocolate Shop item makes the most coins of your chocolate.
 - **Hoppity:** eggs in sight, and the rabbits you are missing.
+- **Stonks Auction:** an alert 5 minutes and 1 minute before it ends.
 - **Share Hoppity eggs** (Experimental, off by default): the same for the eggs found in your lobby, with the same three things told to the server.
 - **Gifts:** players you have not gifted yet, without ironman players if you like.
 - **Year of the Seal:** where the Bouncy Beach Ball comes down, and how often you bounced it.
@@ -350,6 +365,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - Import from Skyblocker, Skytils and ColeWeight codes. Coordinates in chat become waypoints with a click.
 - Fairy Souls you have not found, and the walk to any NPC with `/sanav <NPC>`.
 - **Highlights:** mobs and blocks by type, name or a key, with outline, fill, hitbox, color, strength and distance. `/highlight` shows them as tiles with a live preview, and changes one, a group or a whole page at once. Variants such as Corrupted and Runic can have colors of their own. Party members too, with their names.
+- In `/highlight` every mob is shown as itself with its highlight on it, and each highlight has its own intensity.
 
 ## Scoreboard, tab list and bars
 
@@ -357,6 +373,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **Scoreboard** as a clean panel with icons, progress bars, short numbers and what your purse just changed by.
 - **Added lines:** commissions, Forge, Sky Mall, Fetchur and Puzzler, God Potion, Booster Cookie, Century Cakes, mayor and minister, bits still to get, Garden level and crop milestone.
+- **Your Greenhouse** on every island: when it grows a stage, and each plant's stage and time until it is ready.
 - **Events:** the next ones with their times, each with a switch of its own, and Jacob's contest with its crops, your pace and the medal you would get.
 - **Your party:** each member's head, the leader's crown, and who is in your lobby. Needs the Hypixel Mod API mod.
 - Your computer's clock, if you like.
@@ -369,12 +386,15 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 ![Bars](screenshots/37c.jpg)
 
 - **Bars:** health, mana, XP and air. Hearts, armor and food can be hidden, and health and mana taken out of the action bar.
+- **Five looks for health and mana:** bronze, a big heart and drop, a thin line, flame wings and a dragon eye in your theme's colors. The maximum can be hidden.
 
 ## Chat
 
 ![Chat](screenshots/38.jpg)
 
 - **Tabs:** All, Party, Guild, Private, Co-op and System. They can switch the channel too.
+- **Items tab (new):** all that came in and went out since you started the game, one row an item, with what it is worth and the total profit.
+- **Hide lines like this (new):** right-click a line and hide it with all that differ only in numbers, times or names. An [Undo] comes with it.
 - Repeated messages are merged, and spam such as sack, stash and catch lines can be hidden or shortened. In the Critter Safari each kind of line has its own switch: mounds, walls, Chuckwalla, Shyworm and more.
 - Copy a message with a right click, with or without its colors.
 - Command shortcuts of your own, ready ones for menus and warps, and **Tab** for the names of friends and players you messaged.
@@ -386,8 +406,8 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 - `/ca`, `/cp` and `/cg` switch to all, party or guild chat, or send one message there.
 - **Click a player's name** in the open chat for their profile, as `/pv` shows it.
 - Coordinates in chat get a map pin: a click makes a waypoint.
-- **Chat commands (new, off by default):** your party writes `!w` and, if you lead it, your mod warps everyone. Also `!f7`, `!m7`, `!t5`, `!allinvite`, `!dt`, `!coords`, `!ping`, `!tps`, `!cf`, `!8ball` and more, in party, co-op, guild or private chat. You choose which ones others may use; `!help` lists them.
-- Keys for up to ten commands of your own **(new)**.
+- **Chat commands (off by default):** your party writes `!w` and, if you lead it, your mod warps everyone. Also `!f7`, `!m7`, `!t5`, `!allinvite`, `!dt`, `!coords`, `!ping`, `!tps`, `!cf`, `!8ball` and more, in party, co-op, guild or private chat. You choose which ones others may use; `!help` lists them.
+- **Command keys:** a command of your own on a key, as many as you add, up to twenty.
 - A sound for private messages, with eight to choose from.
 - After a kick from SkyBlock, the 60 seconds until you can join again.
 
@@ -440,7 +460,7 @@ Only you see these.
 
 ## Requirements
 
-- Minecraft 26.3, Fabric Loader, **Fabric API**, Java 25
+- Minecraft 26.3 or 26.4 (each has its own jar), Fabric Loader, **Fabric API**, Java 25
 - Optional: **Mod Menu** (settings button) and **Hypixel Mod API** (exact location and party info)
 
 ## Credits
