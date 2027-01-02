@@ -1,0 +1,16 @@
+name: Title
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/title.yml"]
+permissions:
+  contents: write
+jobs:
+  title:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release edit v0.10-Alpha --title "SkyAtlas v0.10-Alpha"
