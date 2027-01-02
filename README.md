@@ -2,7 +2,7 @@
 
 ![SkyAtlas](screenshots/01.png)
 
-**[Download SkyAtlas v0.10-Alpha-quickfix1 for Minecraft 26.3](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha-quickfix1/skyatlas-v0.10-Alpha-quickfix1%2Bmc26.3.jar)** · **[Download SkyAtlas v0.10-Alpha-quickfix1 for Minecraft 26.4](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha-quickfix1/skyatlas-v0.10-Alpha-quickfix1%2Bmc26.4.jar)** (Fabric). Put it in your `mods` folder together with Fabric API.
+**[Download SkyAtlas v0.10-Alpha-quickfix2 for Minecraft 26.3](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha-quickfix2/skyatlas-v0.10-Alpha-quickfix2%2Bmc26.3.jar)** · **[Download SkyAtlas v0.10-Alpha-quickfix2 for Minecraft 26.4](https://github.com/yasinbugra84/SkyAtlas/releases/download/v0.10-Alpha-quickfix2/skyatlas-v0.10-Alpha-quickfix2%2Bmc26.4.jar)** (Fabric). Put it in your `mods` folder together with Fabric API.
 
 This is an alpha: expect some rough edges. The mod is free and closed source.
 
@@ -273,7 +273,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 
 - **One box** with the caught and missing critters of each biome, three run modes, biome times, objectives and a history of runs with averages and bests. A biome says when it is done.
 - **Critters** in sight in their own colors, how many capsules one has escaped, and a preview of your throw with where it lands.
-- **Floor Drops:** every place, marked in the shape of the drop's own strings or with a box, and a guess of what each one is.
+- **Floor Drops:** each one you see glows, with a guess of what it is, and stays marked through walls until it is picked up **(new)**. If you like, every place one can lie at is marked too, in the shape of the strings or with a box.
 - **Hideyho:** a guide with the shortest walk past the hiding places, its last seen place, and a key to accept its game.
 - **Hideonwall, Hideonfloor and Duplico:** their places, and where you saw one last.
 - **Timers:** Litterbug, Doomspiral throws and Shyworm rests.
@@ -414,7 +414,7 @@ Each tracker shows its time, coins per hour, the items with their worth, and a t
 ## Profile viewer
 
 - **`/pv`** or **`/pv <name>`** opens a player's SkyBlock profile in the game: net worth and what it is made of, skills, slayers, dungeons, inventories and bags, pets, accessories and those missing, museum, collections, mining, foraging with the Heart of the Forest, bestiary, Crimson Isle and the Rift. Click a skill for what belongs to it; hover a line for its details.
-- You need no API key. The data comes from [SkyCrypt](https://sky.shiiyu.moe) through SkyAtlas's own server, and a click on "Data from SkyCrypt" opens the player's page there.
+- You need no API key. The data comes from [SkyCrypt](https://sky.shiiyu.moe) through SkyAtlas's own server, and a click on "Data from SkyCrypt" opens the player's page there, which also brings a newer copy when the one shown is old.
 - If you allow it, your own museum, accessories, bestiary, ender chest, backpacks, pets, equipment and loadouts are filled in the same way when you join, once an hour at most. What the game's own menus show always comes first. Off at first.
 
 ## Cosmetics and visuals
